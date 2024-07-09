@@ -8,7 +8,7 @@
 
 # 📝 학습정리
 `- [[이름] 제목](링크)`
-- [[이준복]SwiftUI DataFlow @State & @Binding](https://github.com/junbok97/SwiftUI/wiki/%5B%EC%9D%B4%EC%A4%80%EB%B3%B5%5D-%E2%80%90-SwiftUI-DataFlow-@State-@Binding)
+- [[이준복] SwiftUI DataFlow @State & @Binding](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EC%9D%B4%EC%A4%80%EB%B3%B5%5D-%E2%80%90-SwiftUI-DataFlow-@State-@Binding)
 
 # 🍎 WWDC 영상 추천
 - [Data Flow Through SwiftUI](https://developer.apple.com/wwdc19/226)
