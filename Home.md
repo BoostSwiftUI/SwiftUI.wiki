@@ -12,10 +12,10 @@
 
 
 <details>
-<summary>권승용</summary>
-<div markdown="1">
+<summary>
+## 권승용 
+</summary>
 
-</div>
 </details>
 
 ## 김대황 
