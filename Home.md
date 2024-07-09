@@ -9,7 +9,14 @@
 # 📝 학습정리
 `- [[이름] 제목](링크)`
 
-## 권승용
+
+
+<details>
+<summary>권승용</summary>
+<div markdown="1">
+
+</div>
+</details>
 
 ## 김대황 
 
