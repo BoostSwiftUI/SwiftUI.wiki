@@ -207,8 +207,7 @@ struct BookView: View {
 하지만, 프로퍼티는 `@State`로 표시했기 때문에, SwiftUI가 우리를 위해 유지해줘요. 프레임워크가 이 View를 다시 렌더링해야 할 다음 번에, 구조체를 다시 인스턴스화하고, 기존 저장소에 다시 연결해요.
 
 아래의 gif를 보면 이해가 빠를 거에요.
-
-<img src="https://github.com/BoostSwiftUI/SwiftUI/assets/57972338/419434f0-7281-4753-80d4-cec060162ae1" alt="SwiftUI가 동작하는 과정을 다이어그램으로 설명하는 사진" width="30%"/>
+![Untitled](https://github.com/BoostSwiftUI/SwiftUI/assets/57972338/74983799-4a4e-4eb4-befb-7145885fb195)
 
 ## Binding의 탄생
 
