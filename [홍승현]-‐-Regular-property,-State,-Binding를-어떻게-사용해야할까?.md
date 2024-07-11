@@ -208,7 +208,7 @@ struct BookView: View {
 
 아래의 gif를 보면 이해가 빠를 거에요.
 
-<img src="https://github.com/BoostSwiftUI/SwiftUI/assets/57972338/2a189a68-c83c-4796-ae40-9e153e0f9d7c" alt="SwiftUI가 동작하는 과정을 다이어그램으로 설명하는 사진" width="30%"/>
+<img src="https://github.com/BoostSwiftUI/SwiftUI/assets/57972338/419434f0-7281-4753-80d4-cec060162ae1" alt="SwiftUI가 동작하는 과정을 다이어그램으로 설명하는 사진" width="30%"/>
 
 ## Binding의 탄생
 
