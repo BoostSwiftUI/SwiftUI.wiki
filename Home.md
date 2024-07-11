@@ -81,6 +81,6 @@
 
 
 # 🍎 WWDC 영상 추천
-- [Data Flow Through SwiftUI](https://developer.apple.com/wwdc19/226)
-- [Data Essentials in SwiftUI](https://developer.apple.com/wwdc20/10040)
+- ✅ [Data Flow Through SwiftUI](https://developer.apple.com/wwdc19/226)
+- ✅ [Data Essentials in SwiftUI](https://developer.apple.com/wwdc20/10040)
 - [Introduction to SwiftUI](https://developer.apple.com/videos/play/wwdc2020/10119)
