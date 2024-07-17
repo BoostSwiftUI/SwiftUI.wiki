@@ -76,7 +76,8 @@
 
 
 # 🍎 WWDC 영상 추천
-- [Discover concurrency in SwiftUI](https://developer.apple.com/wwdc21/10019)
+- [WWDC23 - Demystify SwiftUI Performance](https://developer.apple.com/wwdc23/10160)
+- [WWDC21 - Discover concurrency in SwiftUI](https://developer.apple.com/wwdc21/10019)
 - [WWDC21 - Demystify SwiftUI](https://developer.apple.com/wwdc21/10022)
 - ✅ [Data Flow Through SwiftUI](https://developer.apple.com/wwdc19/226)
 - ✅ [Data Essentials in SwiftUI](https://developer.apple.com/wwdc20/10040)
