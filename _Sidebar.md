@@ -4,6 +4,7 @@
 - [Boost-SwiftUI-240704](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%90240704.md)
 - [Boost-SwiftUI-240709](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%90240709.md)
 - [Boost-SwiftUI-240711](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%90240711.md)
+- [Boost-SwiftUI-240716](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%90240716.md)
 
 # 📝 학습정리
 <details>
