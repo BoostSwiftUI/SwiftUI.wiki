@@ -76,6 +76,7 @@
 
 
 # 🍎 WWDC 영상 추천
+- [WWDC24 - Explore Swift performance](https://developer.apple.com/videos/play/wwdc2024/10217/)
 - [WWDC23 - Demystify SwiftUI Performance](https://developer.apple.com/wwdc23/10160)
 - [WWDC21 - Discover concurrency in SwiftUI](https://developer.apple.com/wwdc21/10019)
 - [WWDC21 - Demystify SwiftUI](https://developer.apple.com/wwdc21/10022)
