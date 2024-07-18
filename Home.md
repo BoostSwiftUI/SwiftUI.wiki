@@ -42,7 +42,9 @@
 - [WWDC21 - Discover concurrency in SwiftUI](https://developer.apple.com/wwdc21/10019)
 - [Introduction to SwiftUI](https://developer.apple.com/videos/play/wwdc2020/10119)
 
-- ✅ WWDC
-- [WWDC21 - Demystify SwiftUI](https://developer.apple.com/wwdc21/10022)
-- [WWDC19 - Data Flow Through SwiftUI](https://developer.apple.com/wwdc19/226)
-- [WWDC29 - Data Essentials in SwiftUI](https://developer.apple.com/wwdc20/10040)
+# ✅ WWDC
+- 7월 18일
+  - [WWDC21 - Demystify SwiftUI](https://developer.apple.com/wwdc21/10022)
+- 7월 11일
+  - [WWDC19 - Data Flow Through SwiftUI](https://developer.apple.com/wwdc19/226)
+  - [WWDC20 - Data Essentials in SwiftUI](https://developer.apple.com/wwdc20/10040)
