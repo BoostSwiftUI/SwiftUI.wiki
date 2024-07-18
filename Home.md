@@ -36,6 +36,7 @@
 
 
 # 🍎 WWDC 영상 추천
+- [[WWDC 한글 자막]](https://chromewebstore.google.com/detail/wwdc-%ED%95%9C%EA%B8%80-%EC%9E%90%EB%A7%89/maldceleendeilpfaoafibpahoopnnof?hl=ko)
 - [WWDC19 - Building Custom views with SwiftUI](https://developer.apple.com/wwdc19/237)
 - [WWDC24 - Explore Swift performance](https://developer.apple.com/videos/play/wwdc2024/10217/)
 - [WWDC23 - Demystify SwiftUI Performance](https://developer.apple.com/wwdc23/10160)
