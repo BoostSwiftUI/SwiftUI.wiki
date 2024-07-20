@@ -21,7 +21,7 @@
 
 
 ### 유정주 
-- [[정주] SwiftUI View 생성과 해제 테스트](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B정주%5D-SwiftUI-View-생성과-해제-테스트)
+- [[유정주] SwiftUI View 생성과 해제 테스트](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EC%A0%95%EC%A3%BC%5D-SwiftUI-%EA%B5%AC%EC%A1%B0%EC%B2%B4%EC%99%80-View-%EC%83%9D%EC%84%B1%EA%B3%BC-%ED%95%B4%EC%A0%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 ### 윤동주
 - [[윤동주] Demystify SwiftUI](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EB%8F%99%EC%A3%BC%5D-Demystify-SwiftUI)
