@@ -152,8 +152,8 @@ A Body: 582BA7
 
 # 의문인 점
 - 3번 테스트에서 기존 `A` 구조체가 해제되지 않은 채 새로운 `A` 구조체가 생성된 이유는 무엇일까
-  - 가설1) `A` 버튼을 눌렀을 때 구조체 관리 책임이 이동되었다.
-    - `Content` Button을 눌렀을 때 `25A2EC`가 최초 생성됨 -> `ContentView`가 25A2EC 관리 책임을 가짐
-    - `A` Button을 눌렀을 때 `AView`로 `25A2EC` 관리 책임이 이관됨
-    - `Content` Button을 눌렀을 때 저장된 `A` 구조체 관리 책임이 없기 때문에 새로운 `A` 구조체를 생성 -> `ContentView`가 `582BA7` 관리 책임을 가짐
-    - `A` Button을 눌렀을 때 `AView`가 관리하는 `AView` 구조체가 `25A2EC`에서 `582BA7`로 변경됨. 따라서 `25A2EC`가 `deinit`됨
+  - 가설1) `View`마다 구조체를 따로 관리한다. (e.g. `ContentView`와 `AView`가 별개의 `AView` 구조체를 관리한다.)
+    - `Content` Button을 눌렀을 때 `25A2EC`가 최초 생성됨 -> `ContentView`에 `AView` 구조체(25A2EC)가 추가된다.
+    - `A` Button을 눌렀을 때 `AView`의 구조체 관리에 `25A2EC`가 추가된다.
+    - `Content` Button을 눌렀을 때 새로운 `A` 구조체를 생성, `25A2EC` 관리는 제거된다.
+    - `A` Button을 눌렀을 때 `AView`가 관리하는 `AView` 구조체가 `25A2EC`에서 `582BA7`로 변경됨. 따라서 `25A2EC`를 관리하는 View가 하나도 없으므로 `25A2EC`는 `deinit`됨
