@@ -1,4 +1,4 @@
-# 👊🏻 SwfitUI 스터디 결과
+# 🚀 SwiftUI 스터디 정산
 # ✍️ 스터디 요약
 - [Boost-SwiftUI-240704](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%90240704.md)
 - [Boost-SwiftUI-240709](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%90240709.md)
