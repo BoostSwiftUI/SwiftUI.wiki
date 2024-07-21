@@ -45,7 +45,7 @@
 - 참고
   - [[WWDC 한글 자막 프로그램]](https://chromewebstore.google.com/detail/wwdc-%ED%95%9C%EA%B8%80-%EC%9E%90%EB%A7%89/maldceleendeilpfaoafibpahoopnnof?hl=ko)
 
-# ✅ WWDC
+# ✅ 함께 본 WWDC
 - 7월 18일
   - [WWDC21 - Demystify SwiftUI](https://developer.apple.com/wwdc21/10022)
 - 7월 11일
