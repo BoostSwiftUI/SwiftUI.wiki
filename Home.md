@@ -29,8 +29,8 @@
 
 
 ### 이준복
-- [[이준복] SwiftUI DataFlow @State & @Binding](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EC%9D%B4%EC%A4%80%EB%B3%B5%5D-%E2%80%90-SwiftUI-DataFlow-@State-@Binding)
-- [[이준복] Data Essentials in SwiftUI @StateObject @ObservableObject @EnvironmentObject](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EC%9D%B4%EC%A4%80%EB%B3%B5%5D-%E2%80%90-Data-Essentials-in-SwiftUI-@StateObject-@ObservableObject-@EnvironmentObject)]
+- [[이준복] SwiftUI DataFlow @State & @Binding](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EC%9D%B4%EC%A4%80%EB%B3%B5%5D-SwiftUI-DataFlow-@State-@Binding)
+- [[이준복] Data Essentials in SwiftUI @StateObject @ObservableObject @EnvironmentObject](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EC%9D%B4%EC%A4%80%EB%B3%B5%5D-Data-Essentials-in-SwiftUI-@StateObject-@ObservableObject-@EnvironmentObject)
 
 ### 홍승현
 - [[승현] Regular property, State, Binding를 어떻게 사용해야할까?](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%ED%99%8D%EC%8A%B9%ED%98%84%5D-%E2%80%90-Regular-property,-State,-Binding%EB%A5%BC-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%95%BC%ED%95%A0%EA%B9%8C%3F)
