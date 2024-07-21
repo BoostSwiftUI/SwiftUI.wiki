@@ -64,18 +64,18 @@ class ReadingListStore: ObservableObject {
     
 <img width="753" alt="6" src="https://github.com/user-attachments/assets/db45881f-e5f1-4ba5-a92d-5dbdbaaa6b33">
 
-
     
 - ReadingListViewer의 body가 호출될때마다 ReadingList() 로 인해  ReadingList.store의 Repeated heap allocation 문제 발생
 - 이때 사용하는것이 `@StateObject`
-- [[StateObject lets SwiftUI instantiate your ObservableObjects at the right time,](https://developer.apple.com/videos/play/wwdc2020/10040/?time=1606)](https://developer.apple.com/videos/play/wwdc2020/10040/?time=1606) [[so you don't incur unnecessary heap allocations, and you don't lose data.](https://developer.apple.com/videos/play/wwdc2020/10040/?time=1610)](https://developer.apple.com/videos/play/wwdc2020/10040/?time=1610)
+- [StateObject lets SwiftUI instantiate your ObservableObjects at the right time,](https://developer.apple.com/videos/play/wwdc2020/10040/?time=1606)
+[so you don't incur unnecessary heap allocations, and you don't lose data.](https://developer.apple.com/videos/play/wwdc2020/10040/?time=1610)
     
-    ![스크린샷 2024-07-21 오후 10.34.42.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/d37d007b-f3d5-48e2-a447-435fb94083fb/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-21_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_10.34.42.png)
-    
+<img width="763" alt="7" src="https://github.com/user-attachments/assets/aeaadd3a-b92f-4072-a925-558a3db50099">
+
+
 
 # `@StateObject`
-
-![스크린샷 2024-07-21 오후 11.02.02.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/eae021b8-4015-442d-91c3-0c83c958a3af/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-21_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_11.02.02.png)
+<img width="437" alt="8" src="https://github.com/user-attachments/assets/b1463548-e4e8-4a6d-82c9-717149ae8994">
 
 ```swift
 struct ReadingList: View {
@@ -95,26 +95,25 @@ struct ReadingItem: View {
 ```
 
 # 그림으로 쉽게 이해하기
+<img width="346" alt="9" src="https://github.com/user-attachments/assets/7b6f3408-603a-430a-b8af-d9361f154cb4"> <br>
+<img width="556" alt="10" src="https://github.com/user-attachments/assets/48bcdee8-a15f-4c82-aee5-b53d05fe39aa"> <br>
+<img width="745" alt="11" src="https://github.com/user-attachments/assets/dd276b9e-35bb-4ae5-b763-c4e885d055cb"> <br>
+<img width="501" alt="12" src="https://github.com/user-attachments/assets/68229f6b-f47f-4ced-a88c-0c67d667611c"> <br>
 
-![스크린샷 2024-07-21 오후 10.29.10.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/933d781d-e463-4cca-b8f2-6a51fc703c54/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-21_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_10.29.10.png)
-
-![스크린샷 2024-07-21 오후 10.29.21.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/a80ce3c1-5b09-4803-9dd6-31fa5f28518e/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-21_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_10.29.21.png)
-
-![스크린샷 2024-07-21 오후 10.32.23.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/19e43c30-a4e2-4471-bc13-32d5fcec69eb/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-21_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_10.32.23.png)
-
-![스크린샷 2024-07-21 오후 11.02.40.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/f783ce59-6f85-44fa-be02-0addcdc4c0ea/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-21_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_11.02.40.png)
-
-[[Note that the lifetime of a view](https://developer.apple.com/videos/play/wwdc2020/10040/?time=1406)](https://developer.apple.com/videos/play/wwdc2020/10040/?time=1406) [[is separate from the lifetime of a struct that defines it.](https://developer.apple.com/videos/play/wwdc2020/10040/?time=1408)](https://developer.apple.com/videos/play/wwdc2020/10040/?time=1408)
+[Note that the lifetime of a view](https://developer.apple.com/videos/play/wwdc2020/10040/?time=1406)
+[is separate from the lifetime of a struct that defines it.](https://developer.apple.com/videos/play/wwdc2020/10040/?time=1408)
 
 # `@EnvironmentObject` 는 왜 생겨났나
 
 - `ObservableObject` 가 필요한 곳이 멀리 떨어져 있다면 ?
+<img width="969" alt="13" src="https://github.com/user-attachments/assets/420ebfb8-4025-4c53-91f6-cd60a7f12b5c">
 
-![스크린샷 2024-07-21 오후 11.59.06.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/d623b85f-be32-4108-a76d-448498711b4d/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-21_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_11.59.06.png)
+
 
 - `ObservableObject` 가 필요하지 않은 뷰임에도 하위 뷰로 전달하기 위해서 추가해주어야 함
+<img width="1118" alt="14" src="https://github.com/user-attachments/assets/7039b161-4af3-4d27-b2b0-4810a5fbcca5">
 
-![스크린샷 2024-07-21 오후 11.58.51.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/66cdc5a8-e8f2-4763-bcd9-b15c34b45b26/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-21_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_11.58.51.png)
+
 
 ```swift
 class MyObservableObject: ObservableObject { }
@@ -155,7 +154,8 @@ struct View4: View {
 
 - 이럴때 사용하는 것이 `@EnvironmentObject`
     
-    ![스크린샷 2024-07-21 오후 11.59.26.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/3f6d6e41-4b9c-4508-9019-f177326b0a68/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-21_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_11.59.26.png)
+<img width="1609" alt="15" src="https://github.com/user-attachments/assets/f5e75398-6f04-4a6c-817d-3e72c11774b5">
+
     
 - 뷰에 `environmentObject` 로 등록하면 계층구조에 상관없이 접근 가능
 - `@EnvironmentObject` 를 사용하여 `ObservableObject` 가 필요한 뷰에서 접근
@@ -199,7 +199,7 @@ struct View4: View {
 }
 ```
 
-[[Luckily, we have a solution for this problem with EnvironmentObject.](https://developer.apple.com/videos/play/wwdc2020/10040/?time=1288)](https://developer.apple.com/videos/play/wwdc2020/10040/?time=1288) [[EnvironmentObject is both a view modifier and a property wrapper.](https://developer.apple.com/videos/play/wwdc2020/10040/?time=1292)](https://developer.apple.com/videos/play/wwdc2020/10040/?time=1292)
+[Luckily, we have a solution for this problem with EnvironmentObject.](https://developer.apple.com/videos/play/wwdc2020/10040/?time=1288)[EnvironmentObject is both a view modifier and a property wrapper.](https://developer.apple.com/videos/play/wwdc2020/10040/?time=1292)
 
 # 참고
 
