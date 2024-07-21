@@ -9,53 +9,30 @@
 # 📝 학습정리
 `- [[이름] 제목](링크)`
 
-<details>
-<summary><h4>권승용</h4></summary>
+### 권승용
+- 
 
-</details>
-
-<details>
-<summary><h4>김대황</h4></summary>
-
+### 김대황
 - [[대황] Demystify SwiftUI](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EB%8C%80%ED%99%A9%5D-Demystify-SwiftUI)
 
-</details>
 
+### 정다함
+- 
 
-<details>
-<summary><h4>정다함</h4></summary>
-
-</details>
-
-
-<details>
-<summary><h4>유정주</h4></summary>
-
+### 유정주
 - [[정주] SwiftUI View 생성과 해제 테스트](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EC%A0%95%EC%A3%BC%5D-SwiftUI-%EA%B5%AC%EC%A1%B0%EC%B2%B4%EC%99%80-View-%EC%83%9D%EC%84%B1%EA%B3%BC-%ED%95%B4%EC%A0%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 - [[정주] SwiftUI 찍먹 후기](https://jeong9216.tistory.com/726)
 
-</details>
 
-<details>
-<summary><h4>윤동주</h4></summary>
-
+### 윤동주
 - [[동주] Demystify SwiftUI](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EB%8F%99%EC%A3%BC%5D-Demystify-SwiftUI)
 
-</details>
 
-<details>
-<summary><h4>이준복</h4></summary>
-
+### 이준복
 - [[준복] SwiftUI DataFlow @State & @Binding](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EC%9D%B4%EC%A4%80%EB%B3%B5%5D-%E2%80%90-SwiftUI-DataFlow-@State-@Binding)
 
-</details>
-
-<details>
-<summary><h4>홍승현</h4></summary>
-
+### 홍승현
 - [[승현] Regular property, State, Binding를 어떻게 사용해야할까?](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%ED%99%8D%EC%8A%B9%ED%98%84%5D-%E2%80%90-Regular-property,-State,-Binding%EB%A5%BC-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%95%BC%ED%95%A0%EA%B9%8C%3F)
-
-</details>
 
 
 # 🍎 WWDC 영상 추천
