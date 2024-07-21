@@ -6,7 +6,7 @@
 - [Boost-SwiftUI-240716](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%90240716.md)
 - [Boost‐SwiftUI‐240718](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%90240718.md)
 
-# ✅ WWDC
+# ✅ 함께 본 WWDC
 - 7월 18일
   - [WWDC21 - Demystify SwiftUI](https://developer.apple.com/wwdc21/10022)
 - 7월 11일
