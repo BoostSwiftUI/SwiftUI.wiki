@@ -27,7 +27,7 @@
     // inert modifier Sample
     opacity(1)
     padding(0)
-    transfromEnvironment(...) {}
+    transformEnvironment(...) {}
     ```
     
     - 그래서 개인적으로 디자인시스템의 뷰 설계 시, ViewModifier 형태로 변형시에 넣는 값에 Optional 을 넣는 걸 선호하는 편
