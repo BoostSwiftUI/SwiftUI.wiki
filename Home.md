@@ -39,10 +39,8 @@
 
 
 # 🍎 WWDC 영상 추천
-- [WWDC23 - Discover Observation in SwiftUI](https://developer.apple.com/wwdc23/10149)
 - [WWDC19 - Building Custom views with SwiftUI](https://developer.apple.com/wwdc19/237)
 - [WWDC24 - Explore Swift performance](https://developer.apple.com/videos/play/wwdc2024/10217/)
-- [WWDC23 - Demystify SwiftUI Performance](https://developer.apple.com/wwdc23/10160)
 - [WWDC21 - Discover concurrency in SwiftUI](https://developer.apple.com/wwdc21/10019)
 - [WWDC20 - Introduction to SwiftUI](https://developer.apple.com/videos/play/wwdc2020/10119)
 - [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
@@ -52,6 +50,9 @@
 - WWDC22 부터 Apple에서 한글 자막 지원
 
 # ✅ 함께 본 WWDC
+- 7월 25일
+  - [WWDC23 - Demystify SwiftUI Performance](https://developer.apple.com/wwdc23/10160)
+  - [WWDC23 - Discover Observation in SwiftUI](https://developer.apple.com/wwdc23/10149)
 - 7월 18일
   - [WWDC21 - Demystify SwiftUI](https://developer.apple.com/wwdc21/10022)
 - 7월 11일
