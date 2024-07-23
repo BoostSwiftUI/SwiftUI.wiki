@@ -1,10 +1,10 @@
-# 원본 텍스트 파일
+## 원본 텍스트 파일
 
 [Boost-SwiftUI-240723.txt](https://github.com/user-attachments/files/16349814/Boost-SwiftUI-240723.txt)
 
 ---
 
-# 스터디 시간 및 참여자
+## 스터디 시간 및 참여자
 
 - 2024.07.23 화 오후 9:06 ・ 77분 54초
 - 권승용 김대황 유정주 정다함 이준복 윤동주 홍승현
