@@ -36,6 +36,9 @@
 - [[승현] Regular property, State, Binding를 어떻게 사용해야할까?](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%ED%99%8D%EC%8A%B9%ED%98%84%5D-%E2%80%90-Regular-property,-State,-Binding%EB%A5%BC-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%95%BC%ED%95%A0%EA%B9%8C%3F)
 
 # ✅ 함께 본 WWDC
+- 7월 25일
+  - [WWDC23 - Demystify SwiftUI Performance](https://developer.apple.com/wwdc23/10160)
+  - [WWDC23 - Discover Observation in SwiftUI](https://developer.apple.com/wwdc23/10149)
 - 7월 18일
   - [WWDC21 - Demystify SwiftUI](https://developer.apple.com/wwdc21/10022)
 - 7월 11일
