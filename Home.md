@@ -37,6 +37,7 @@
 
 
 # 🍎 WWDC 영상 추천
+- [WWDC23 - Discover Observation in SwiftUI](https://developer.apple.com/wwdc23/10149)
 - [WWDC19 - Building Custom views with SwiftUI](https://developer.apple.com/wwdc19/237)
 - [WWDC24 - Explore Swift performance](https://developer.apple.com/videos/play/wwdc2024/10217/)
 - [WWDC23 - Demystify SwiftUI Performance](https://developer.apple.com/wwdc23/10160)
