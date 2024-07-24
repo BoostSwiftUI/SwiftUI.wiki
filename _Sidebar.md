@@ -14,7 +14,7 @@
 
 ### 김대황
 - [[대황] Demystify SwiftUI](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EB%8C%80%ED%99%A9%5D-Demystify-SwiftUI)
-
+- [[대황] Demystify SwiftUI Performance](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EB%8C%80%ED%99%A9%5D-Demystify-SwiftUI-performance)
 
 ### 정다함
 - 
