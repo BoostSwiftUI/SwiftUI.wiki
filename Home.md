@@ -20,6 +20,7 @@
 
 ### 정다함
 - [[다함] Demystify SwiftUI](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B다함%5D-DemystifySwiftUI)
+- [[다함] SwiftUI 성능 쉽게 이해하기](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B다함%5D-SwitUI-성능-쉽게-이해하기)
 
 
 ### 유정주
