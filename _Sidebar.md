@@ -17,7 +17,7 @@
 - [[대황] Demystify SwiftUI Performance](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EB%8C%80%ED%99%A9%5D-Demystify-SwiftUI-performance)
 
 ### 정다함
-- 
+- [[다함] Demystify SwiftUI](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B다함%5D-DemystifySwiftUI)
 
 ### 유정주
 - [[정주] SwiftUI View 생성과 해제 테스트](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EC%A0%95%EC%A3%BC%5D-SwiftUI-%EA%B5%AC%EC%A1%B0%EC%B2%B4%EC%99%80-View-%EC%83%9D%EC%84%B1%EA%B3%BC-%ED%95%B4%EC%A0%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8)
