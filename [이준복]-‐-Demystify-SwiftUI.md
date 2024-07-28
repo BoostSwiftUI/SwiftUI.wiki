@@ -1,3 +1,19 @@
+
+
+
+
+![Uploading 1.png…]()
+
+
+
+
+
+
+
+
+
+![스크린샷 2024-07-28 오후 3.50.36.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/09bd721b-b42f-4994-9bdb-2b6bc46321dc/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-28_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_3.50.36.png)
+
 # 🤔 SwiftUI는 우리의 코드에서 어떤걸 볼까 ?
 
 ### **Identity**
@@ -96,9 +112,6 @@ SwiftUI는 view hierarchy를 사용하여 뷰에 대한 암시적 ID(**implicit 
 
 ![스크린샷 2024-07-28 오후 5.35.45.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/f2a804f7-b3d1-4924-bf8e-dfaf64590bda/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-28_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_5.35.45.png)
 
-# Lifetime
-
-# Dependencies
 
 # 참고
 
