@@ -1,22 +1,3 @@
-<img width="1512" alt="1" src="https://github.com/user-attachments/assets/fafd5fde-f8e9-4f1a-9915-bc46d12221f8">
-<img width="1512" alt="2" src="https://github.com/user-attachments/assets/c5e7f1d6-5de5-4ad5-8772-bb4753d8c8f3">
-<img width="1512" alt="3" src="https://github.com/user-attachments/assets/5b52e3ca-e21e-4736-b6a9-9180915c75f0">
-<img width="1512" alt="4" src="https://github.com/user-attachments/assets/7c8406fc-4d07-4ac5-a1e1-ce8f89ce3fce">
-<img width="1512" alt="5" src="https://github.com/user-attachments/assets/8c698b5a-41bf-407d-bea5-6aa7c22ced86">
-<img width="1512" alt="16" src="https://github.com/user-attachments/assets/dcd21a86-68ca-451f-9bc7-681598d09cdc">
-<img width="1512" alt="15" src="https://github.com/user-attachments/assets/a4c24426-797e-4bae-8408-d94f4cf56eb9">
-<img width="1512" alt="14" src="https://github.com/user-attachments/assets/97af6b0d-d741-4ccd-a5a7-3f2d9ed21b86">
-<img width="1512" alt="13" src="https://github.com/user-attachments/assets/35b6b9eb-c308-4deb-9af7-0b133f51ddf4">
-<img width="1512" alt="12" src="https://github.com/user-attachments/assets/f895e999-59ab-4b2f-971d-2fd5b4c59a9c">
-<img width="1512" alt="11" src="https://github.com/user-attachments/assets/af7057a6-f252-49e6-a95a-65f7f21a7376">
-<img width="1512" alt="10" src="https://github.com/user-attachments/assets/8dc2609d-d418-4f92-a37c-8c40296e35eb">
-<img width="1512" alt="9" src="https://github.com/user-attachments/assets/2866c88f-e39a-4487-a0ad-203ab71ea4ec">
-<img width="1512" alt="8" src="https://github.com/user-attachments/assets/f1b77468-09a2-4b70-95f1-015202325468">
-<img width="1512" alt="7" src="https://github.com/user-attachments/assets/eb996ca4-2663-446f-a6d9-c1f59a7ab5c4">
-<img width="1512" alt="6" src="https://github.com/user-attachments/assets/897bfd7d-a1eb-444a-b1b3-dd06ed45883b">
-
-
-
 # 🤔 SwiftUI는 우리의 코드에서 어떤걸 볼까 ?
 
 ### **Identity**
@@ -40,7 +21,7 @@
 
 # State(Value)는 identity가 아니다
 
-![스크린샷 2024-07-29 오후 3.25.58.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/f7bb3bc7-1223-4aa1-b191-86f33f3929fd/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-29_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_3.25.58.png)
+<img width="1512" alt="1" src="https://github.com/user-attachments/assets/fafd5fde-f8e9-4f1a-9915-bc46d12221f8">
 
 테세우스라는 이름(identity)을 가진 고양이가 있을 때 상태(State)가 변할 수 있음 
 
@@ -51,8 +32,7 @@
 **Why? State(Value)가 변화하는거지 identity가 변하는 것이 아니기 때문**
 
 **이것이 view의 identity와 lifetime을 연결하는 본질(essence)**
-
-![스크린샷 2024-07-29 오후 3.30.57.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/130f9823-ad23-45d4-ade8-de6b0e79d51b/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-29_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_3.30.57.png)
+<img width="1512" alt="2" src="https://github.com/user-attachments/assets/c5e7f1d6-5de5-4ad5-8772-bb4753d8c8f3">
 
 - 테세우스 처럼 view는 **identity가 동일하다면 state(value)가 달라도 동일한 view로 인식**
 - identity를 사용하면 시간에 따라 변화하는 다양한 Value를 안정적으로 정의 가능
@@ -60,13 +40,13 @@
 
 # View value ≠ View Identity
 
-![스크린샷 2024-07-29 오후 3.46.53.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/86cbe074-3271-4e3e-b830-d05d83f44a94/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-29_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_3.46.53.png)
+<img width="1512" alt="3" src="https://github.com/user-attachments/assets/5b52e3ca-e21e-4736-b6a9-9180915c75f0">
+<img width="1512" alt="4" src="https://github.com/user-attachments/assets/7c8406fc-4d07-4ac5-a1e1-ce8f89ce3fce">
 
-![스크린샷 2024-07-29 오후 3.50.52.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/cc0302e0-014d-4a94-b81f-9556c9b680f3/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-29_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_3.50.52.png)
 
 처음 body가 실행되어  `PurrDecibelView(intensity: 25)` 가 생성되고 나중에 `PurrDecibelView(intensity: 50)` 이 생성되면 SwiftUI는 뷰가 변경되었는지 비교하기 위해 값의 복사본을 유지한 뒤 비교한 후에 소멸 시킴
 
-![스크린샷 2024-07-29 오후 3.51.04.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/09412ab1-bb0c-4e94-8bf3-74cfb015b8f1/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-29_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_3.51.04.png)
+<img width="1512" alt="5" src="https://github.com/user-attachments/assets/8c698b5a-41bf-407d-bea5-6aa7c22ced86">
 
 여기서 주목해야할 점은 view value와 view identity는 다르다는 것
 
@@ -76,7 +56,7 @@ view value는 일시적이기 때문에 view lifetime에 의존해선 안됨
 
 # A view’s lifetime is the duration of the identity
 
-![스크린샷 2024-07-29 오후 3.55.12.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/357f4a4e-b1b8-4d5e-83fd-3299f1a411a9/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-29_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_3.55.12.png)
+<img width="1512" alt="6" src="https://github.com/user-attachments/assets/897bfd7d-a1eb-444a-b1b3-dd06ed45883b">
 
 view가 처음 생성되고 onAppear될때 SwiftUI는 identity를 할당 (Explicit or Structural)
 
@@ -86,13 +66,11 @@ view의 lifetime이 종료될때는 identity가 바뀌거나 view가 제거될 �
 
 결과적으로 view의 lifetime은 view의 identity 지속시간이 됨
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/38d80a14-fa03-4388-b5e0-b0f64d766161/Untitled.png)
-
+<img width="1512" alt="7" src="https://github.com/user-attachments/assets/eb996ca4-2663-446f-a6d9-c1f59a7ab5c4">
 # State lifetime = View lifetime
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/29fb5819-c5a4-446a-b862-a2df8f126326/Untitled.png)
-
-![스크린샷 2024-07-29 오후 4.13.37.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/952dec71-4c36-4220-9569-e7db45d39fff/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-29_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_4.13.37.png)
+<img width="1512" alt="8" src="https://github.com/user-attachments/assets/f1b77468-09a2-4b70-95f1-015202325468">
+<img width="1512" alt="9" src="https://github.com/user-attachments/assets/2866c88f-e39a-4487-a0ad-203ab71ea4ec">
 
 SwiftUI가 view에서 `@state`, `@stateObject` 를 보면 해당 데이터를 view의 lifetime동안 유지해야한다는것을 인식
 
@@ -100,29 +78,29 @@ SwiftUI가 view에서 `@state`, `@stateObject` 를 보면 해당 데이터를 vi
 
 view의 ID가 처음 생성될때 SwiftUI는 `@state`, `@stateObject` 의 초기값을 사용하여 메모리에 저장소(storage)를 할당
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/3fb71342-e146-4466-a5cd-da655842d6fc/Untitled.png)
+<img width="1512" alt="10" src="https://github.com/user-attachments/assets/8dc2609d-d418-4f92-a37c-8c40296e35eb">
 
 `title state` 를 예시로 보면 SwiftUI는 storage가 변경되어 view의 body가 재호출(re-evaluated)되어도 view의 lifetime동안 storage를 유지(persist)
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/972c03a6-c086-4fed-b16d-dd89304f9180/Untitled.png)
+<img width="1512" alt="11" src="https://github.com/user-attachments/assets/af7057a6-f252-49e6-a95a-65f7f21a7376">
 
 지난 시간 학습을 통해 위 예제 코드에는 두개의 뷰에 다른 Structural Identity가 할당됨
 
 지난번에는 이것이 애니메이션에 어떤 영향을 미치는지에 대해서만 학습했지만 이것은 state 지속성에도 영향을 미침 
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/5923717f-e906-4917-98e4-469ba9287697/Untitled.png)
+<img width="1512" alt="12" src="https://github.com/user-attachments/assets/f895e999-59ab-4b2f-971d-2fd5b4c59a9c">
 
 실제로 body가 처음 동작하게 되면 실제 분기에서 `dayTime` 이 `True` 일때 SwiftUI는 초기값을 사용해 영구 저장소를 할당함
 
 SwiftUI는 view의 lifetime동안 다양한 작업에 의해 state가 바뀌어도 이 저장소를 유지함
 
-![스크린샷 2024-07-29 오후 4.22.54.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/408c00da-c69d-404b-9234-af57e43f364c/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-29_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_4.22.54.png)
+<img width="1512" alt="13" src="https://github.com/user-attachments/assets/35b6b9eb-c308-4deb-9af7-0b133f51ddf4">
 
 하지만 `dayTime` 이 `False` 로 변경되어 분기가 바뀌게 되면 SwiftUI는 다른 identity를 가진 view라고 인식하게 됨 
 
 SwiftUI는 다른 view라고 인식했기 때문에 초기값을 사용하여 새로운 영구저장소를 할당하고 기존에 있던 영구 저장소는 할당 취소 됨 
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/0b5d04e7-20a7-46c3-8620-48bae73596e1/Untitled.png)
+<img width="1512" alt="14" src="https://github.com/user-attachments/assets/97af6b0d-d741-4ccd-a5a7-3f2d9ed21b86">
 
 하지만 다시 원래 분기로 돌아간다면 ?? 아까와 같은 상황이 발생
 
@@ -130,9 +108,8 @@ SwiftUI는 다른 view라고 인식했기 때문에 초기값을 사용하여 �
 
 즉 identity가 바뀔때마다 state는 대체(replace)된다는 것
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/31e056ab-8678-4606-a8d4-c79de4cfa873/Untitled.png)
-
-![스크린샷 2024-07-29 오후 4.25.44.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/f38f0fc3-cd02-4b00-8e80-49ffef80fa06/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-07-29_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_4.25.44.png)
+<img width="1512" alt="15" src="https://github.com/user-attachments/assets/a4c24426-797e-4bae-8408-d94f4cf56eb9">
+<img width="1512" alt="16" src="https://github.com/user-attachments/assets/dcd21a86-68ca-451f-9bc7-681598d09cdc">
 
 identity가 변경되면 state(storage)가 교체(replaced)
 
