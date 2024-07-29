@@ -94,13 +94,17 @@ view의 ID가 처음 생성될때 SwiftUI는 `@state`, `@stateObject` 의 초기
 
 SwiftUI는 view의 lifetime동안 다양한 작업에 의해 state가 바뀌어도 이 저장소를 유지함
 
-<img width="1512" alt="13" src="https://github.com/user-attachments/assets/35b6b9eb-c308-4deb-9af7-0b133f51ddf4">
+
+
+<img width="1512" alt="13" src="https://github.com/user-attachments/assets/3ca48a09-1b37-4cc3-abab-adac301218a5">
+
 
 하지만 `dayTime` 이 `False` 로 변경되어 분기가 바뀌게 되면 SwiftUI는 다른 identity를 가진 view라고 인식하게 됨 
 
 SwiftUI는 다른 view라고 인식했기 때문에 초기값을 사용하여 새로운 영구저장소를 할당하고 기존에 있던 영구 저장소는 할당 취소 됨 
 
-<img width="1512" alt="14" src="https://github.com/user-attachments/assets/97af6b0d-d741-4ccd-a5a7-3f2d9ed21b86">
+<img width="1512" alt="14" src="https://github.com/user-attachments/assets/35b6b9eb-c308-4deb-9af7-0b133f51ddf4">
+
 
 하지만 다시 원래 분기로 돌아간다면 ?? 아까와 같은 상황이 발생
 
@@ -108,8 +112,9 @@ SwiftUI는 다른 view라고 인식했기 때문에 초기값을 사용하여 �
 
 즉 identity가 바뀔때마다 state는 대체(replace)된다는 것
 
-<img width="1512" alt="15" src="https://github.com/user-attachments/assets/a4c24426-797e-4bae-8408-d94f4cf56eb9">
-<img width="1512" alt="16" src="https://github.com/user-attachments/assets/dcd21a86-68ca-451f-9bc7-681598d09cdc">
+<img width="1512" alt="15" src="https://github.com/user-attachments/assets/97af6b0d-d741-4ccd-a5a7-3f2d9ed21b86">
+<img width="1512" alt="16" src="https://github.com/user-attachments/assets/a4c24426-797e-4bae-8408-d94f4cf56eb9">
+
 
 identity가 변경되면 state(storage)가 교체(replaced)
 
@@ -117,7 +122,7 @@ identity는 view의 lifetime에 연관되어 있기 때문에
 
 state의 persistence는 view의 lifetime와 연관이 있다는 것
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/d22aca8a-5a57-478f-8331-ec78e6652df2/Untitled.png)
+<img width="1512" alt="17" src="https://github.com/user-attachments/assets/dcd21a86-68ca-451f-9bc7-681598d09cdc">
 
 # Lifetime
 
@@ -130,3 +135,7 @@ state의 persistence는 view의 lifetime와 연관이 있다는 것
 - A view's lifetime is the duration of its identity
 - Persistence of state is tied to lifetime
 - Provide a stable identity for your data
+
+# 참고
+
+https://developer.apple.com/videos/play/wwdc2021/10022
