@@ -10,7 +10,7 @@
 
 - SwiftUI가 뷰와 데이터의 **존재(existence)**를 시간에 따라 추적하는 방법
 
-### **Dependencies**
+### **Dependency**
 
 - SwiftUI가 인터페이스를 업데이트해야하는 **시기(when)**와 이유**(why)**를 이해하는 방법
 
