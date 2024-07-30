@@ -3,11 +3,11 @@ https://junbok97.tistory.com/366
 # 요약
 
 - SwiftUI는 View와 View의 State관리가 중요
-- SwiftUI는 `@State` 를 통해 **Single Source of Truth(SOT)**를 나타낼수 있음
+- SwiftUI는 `@State` 를 통해 **Single Source of Truth(SOT)** 를 나타낼수 있음
 - SwiftUI는 `@State` 로 선언된 상태 프로퍼티의 저장소를 관리
-- `@Binding` 을 통해 **Single Source of Truth(SOT)**에 접근 가능
+- `@Binding` 을 통해 **Single Source of Truth(SOT)** 에 접근 가능
 - `@Binding` 을 할때는 @State 로 선언된 상태 프로퍼티의 이름에 prefix로 $표시를 추가해 사용
-- SwiftUI는 **State프로퍼티**가 변하면 **State프로퍼티**가 포함된 View 계층구조의 일부 View들을 업데이트
+- SwiftUI는 **State프로퍼티**가 변하면 **State프로퍼티** 가 포함된 View 계층구조의 일부 View들을 업데이트
 
 # SwiftUI가 가장 중요하게 생각하는 것
 
