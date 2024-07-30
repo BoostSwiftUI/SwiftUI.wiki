@@ -48,6 +48,7 @@
 - [WWDC20 - Introduction to SwiftUI](https://developer.apple.com/videos/play/wwdc2020/10119)
 - [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
 - [WWDC23 - Explore SwiftUI Animation](https://developer.apple.com/wwdc23/10156)
+- [WWDC23 - Discover Observation in SwiftUI](https://developer.apple.com/wwdc23/10149)
 
 ### 참고
   - [[WWDC 한글 자막 프로그램]](https://chromewebstore.google.com/detail/wwdc-%ED%95%9C%EA%B8%80-%EC%9E%90%EB%A7%89/maldceleendeilpfaoafibpahoopnnof?hl=ko)
@@ -58,7 +59,6 @@
   - [WWDC24 - Explore Swift performance](https://developer.apple.com/videos/play/wwdc2024/10217/)
 - 7월 25일
   - [WWDC23 - Demystify SwiftUI Performance](https://developer.apple.com/wwdc23/10160)
-  - [WWDC23 - Discover Observation in SwiftUI](https://developer.apple.com/wwdc23/10149)
 - 7월 18일
   - [WWDC21 - Demystify SwiftUI](https://developer.apple.com/wwdc21/10022)
 - 7월 11일
