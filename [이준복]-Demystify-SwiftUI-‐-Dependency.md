@@ -1,3 +1,33 @@
+
+<img width="1512" alt="1" src="https://github.com/user-attachments/assets/54ae8a7a-ed54-4866-8605-1fbb8ef9c688">
+<img width="1512" alt="2" src="https://github.com/user-attachments/assets/24a4b707-c7b5-4ef3-8442-74b9089c1655">
+<img width="1512" alt="3" src="https://github.com/user-attachments/assets/c52a7504-0371-4b47-9e1d-16ea782095c7">
+<img width="1512" alt="4" src="https://github.com/user-attachments/assets/11756fef-8d40-4ca0-b1ac-2acacf08b08b">
+<img width="1512" alt="5" src="https://github.com/user-attachments/assets/8f45c178-7507-4861-8647-0a944b229e6f">
+<img width="1512" alt="6" src="https://github.com/user-attachments/assets/0a1b7f06-b506-4058-acad-c9e0d7e542fe">
+<img width="1512" alt="7" src="https://github.com/user-attachments/assets/e6070d8e-298a-4c05-8352-ecb2a1f61f1a">
+<img width="1512" alt="8" src="https://github.com/user-attachments/assets/f1ce9c5a-fd03-415d-902a-fbd76f8976f6">
+<img width="1512" alt="9" src="https://github.com/user-attachments/assets/525f998c-8f85-405c-9c72-2a1049ebb77d">
+<img width="1920" alt="10" src="https://github.com/user-attachments/assets/2ef420b7-79c6-4a7c-a39b-856c8424d9f4">
+<img width="819" alt="11" src="https://github.com/user-attachments/assets/3ed40a44-03a1-4b48-85f7-d2755599e5fe">
+<img width="894" alt="12" src="https://github.com/user-attachments/assets/fb55a04f-c85a-4b90-9c97-09ac91dc8082">
+<img width="746" alt="13" src="https://github.com/user-attachments/assets/92a93df2-68d3-45ef-bfbe-c187b9a89bee">
+<img width="762" alt="14" src="https://github.com/user-attachments/assets/bdfdf12e-280f-4565-9af1-6f1bf05fe52f">
+<img width="1920" alt="15" src="https://github.com/user-attachments/assets/9ca87352-08f1-435e-a5c0-7c8fadc5568d">
+<img width="1920" alt="16" src="https://github.com/user-attachments/assets/be24b048-e122-4796-8cc6-c386a3847405">
+<img width="1920" alt="17" src="https://github.com/user-attachments/assets/c766c13b-a0d2-4e35-9831-38470ecd9083">
+<img width="1920" alt="18" src="https://github.com/user-attachments/assets/f1916976-7eb5-41b0-98e9-17c474513d9c">
+<img width="1920" alt="19" src="https://github.com/user-attachments/assets/50d26b2e-6a55-450e-93d0-ddde528929fb">
+<img width="827" alt="20" src="https://github.com/user-attachments/assets/624108e2-a3a2-461d-a2c9-f382b6ca9dbb">
+<img width="1920" alt="21" src="https://github.com/user-attachments/assets/a2316ce4-46fc-4deb-90bb-5ad6047e54a4">
+<img width="1920" alt="22" src="https://github.com/user-attachments/assets/7a450997-0107-4722-9f0a-9a69835207ea">
+<img width="1920" alt="23" src="https://github.com/user-attachments/assets/770b0899-4b7e-420d-8b94-e43125987345">
+<img width="892" alt="24" src="https://github.com/user-attachments/assets/89f2ad18-8dc6-4d18-9ae4-380b0c005b14">
+
+
+
+
+
 # 🤔 SwiftUI는 우리의 코드에서 어떤걸 볼까 ?
 
 ### **Identity**
