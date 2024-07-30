@@ -2,15 +2,15 @@
 
 ### **Identity**
 
-- SwiftUI가 여러번의 업데이트 동안 **요소(element)**가 동일한것인지 다른것인지 **인식(recognize)**하는 방법
+- SwiftUI가 여러번의 업데이트 동안 **요소(element)** 가 동일한것인지 다른것인지 **인식(recognize)** 하는 방법
 
 ### **Lifetime**
 
-- SwiftUI가 뷰와 데이터의 **존재(existence)**를 시간에 따라 추적하는 방법
+- SwiftUI가 뷰와 데이터의 **존재(existence)** 를 시간에 따라 추적하는 방법
 
 ### **Dependency**
 
-- SwiftUI가 인터페이스를 업데이트해야하는 **시기(when)**와 이유**(why)**를 이해하는 방법
+- SwiftUI가 인터페이스를 업데이트해야하는 **시기(when)** 와 이유 **(why)** 를 이해하는 방법
 
 이 세 가지 개념을 통해 SwiftUI는 **변경해야할 사항(what needs to change)**, **시기(when)**, **방법(how)** 을 **결정**할 수 있어 결과적으로 동적인 사용자 인터페이스가 화면에 표시
 
@@ -85,6 +85,7 @@ view의 value(struct)는 수명이 매우 짧아 값 비교에만 사용되지�
 - **identity는 dependecy graph의 핵심(backbone)**
 - 모든 view는 **명시적(Explicit)** 또는 **구조적(Structural)** identity를 가지고 있음
 - 이 identity를 통해 SwiftUI는 변경사항을 올바른 View에 전달하고 UI를 효율적으로 업데이트 할 수 있음
+
 <img width="500" alt="11" src="https://github.com/user-attachments/assets/3ed40a44-03a1-4b48-85f7-d2755599e5fe">
 
 ### Kinds of dependencies
@@ -94,6 +95,7 @@ view의 value(struct)는 수명이 매우 짧아 값 비교에만 사용되지�
 - `@StateObject`
 - `@ObservedObject`
 - `@EnvironmnetObject`
+
 <img width="500" alt="12" src="https://github.com/user-attachments/assets/fb55a04f-c85a-4b90-9c97-09ac91dc8082">
 
 # identity의 활용을 향상시키는 방법
@@ -111,7 +113,7 @@ dependency graph를 업데이트 하지 않아도 되기 때문에 성능(perfor
 
 **하지만 안정성이 좋다고 해서 유일한 것은 아님**
 
-<img width="746" alt="13" src="https://github.com/user-attachments/assets/92a93df2-68d3-45ef-bfbe-c187b9a89bee">
+<img width="500" alt="13" src="https://github.com/user-attachments/assets/92a93df2-68d3-45ef-bfbe-c187b9a89bee">
 
 ## Identifier의 고유성(uniqueness)
 
@@ -119,7 +121,7 @@ dependency graph를 업데이트 하지 않아도 되기 때문에 성능(perfor
 
 즉, 각각의 identity는 단 하나의 뷰(single view)에만 매핑 되어야 함 (1:1 매치)
 
-<img width="762" alt="14" src="https://github.com/user-attachments/assets/bdfdf12e-280f-4565-9af1-6f1bf05fe52f">
+<img width="500" alt="14" src="https://github.com/user-attachments/assets/bdfdf12e-280f-4565-9af1-6f1bf05fe52f">
 
 # Example of Explicit identity
 
@@ -154,6 +156,7 @@ serialNumber 같은 unique한 id를 사용하는 것이 더 나은 애니메이�
 - identity는 고유해야함 identity를 공유하면 안됨
 
 SwiftUI는 이러한 속성을 사용하여 버그없이 원할하게 실행되도록 함
+
 <img width="500" alt="20" src="https://github.com/user-attachments/assets/624108e2-a3a2-461d-a2c9-f382b6ca9dbb">
 
 # **Structural** Identity 사용 시 고려사항
