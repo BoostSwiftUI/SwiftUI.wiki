@@ -82,22 +82,19 @@ view의 value(struct)는 수명이 매우 짧아 값 비교에만 사용되지�
 
 
 ### Identity is the backbone of the graph
-
 - **identity는 dependecy graph의 핵심(backbone)**
 - 모든 view는 **명시적(Explicit)** 또는 **구조적(Structural)** identity를 가지고 있음
 - 이 identity를 통해 SwiftUI는 변경사항을 올바른 View에 전달하고 UI를 효율적으로 업데이트 할 수 있음
+<img width="500" alt="11" src="https://github.com/user-attachments/assets/3ed40a44-03a1-4b48-85f7-d2755599e5fe">
 
 ### Kinds of dependencies
-
 - `@Binding`
 - `@Environmnet`
 - `@State`
 - `@StateObject`
 - `@ObservedObject`
 - `@EnvironmnetObject`
-
-<img width="819" alt="11" src="https://github.com/user-attachments/assets/3ed40a44-03a1-4b48-85f7-d2755599e5fe">
-<img width="894" alt="12" src="https://github.com/user-attachments/assets/fb55a04f-c85a-4b90-9c97-09ac91dc8082">
+<img width="500" alt="12" src="https://github.com/user-attachments/assets/fb55a04f-c85a-4b90-9c97-09ac91dc8082">
 
 # identity의 활용을 향상시키는 방법
 
@@ -157,7 +154,7 @@ serialNumber 같은 unique한 id를 사용하는 것이 더 나은 애니메이�
 - identity는 고유해야함 identity를 공유하면 안됨
 
 SwiftUI는 이러한 속성을 사용하여 버그없이 원할하게 실행되도록 함
-<img width="827" alt="20" src="https://github.com/user-attachments/assets/624108e2-a3a2-461d-a2c9-f382b6ca9dbb">
+<img width="500" alt="20" src="https://github.com/user-attachments/assets/624108e2-a3a2-461d-a2c9-f382b6ca9dbb">
 
 # **Structural** Identity 사용 시 고려사항
 
@@ -181,7 +178,7 @@ SwiftUI의 modifier은 저렴하기 때문에 Inser modifier의 비용은 거의
 - branch를 불필요하게 사용하면 성능 저하, 애니메이션 오류, state 손실 등이 발생
 - branch 도입 시에는 여러 view를 나타내는지 아니면 단일 view의 다른 state를 나타내는지 것인지 고려
 - 단일 view를 나타내는 것이라면 보통은 Insert modifier을 사용하는 것이 더 나음
-<img width="892" alt="24" src="https://github.com/user-attachments/assets/89f2ad18-8dc6-4d18-9ae4-380b0c005b14">
+<img width="500" alt="24" src="https://github.com/user-attachments/assets/89f2ad18-8dc6-4d18-9ae4-380b0c005b14">
 
 
 # 참고
