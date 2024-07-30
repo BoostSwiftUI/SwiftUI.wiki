@@ -33,8 +33,8 @@
 
 
 ### 이준복
-- [[이준복] Data Flow Through SwiftUI ‐ @State @Binding](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EC%9D%B4%EC%A4%80%EB%B3%B5%5D-Data-Flow-Through-SwiftUI-%E2%80%90-@State-@Binding)
-- [[이준복] Data Essentials in SwiftUI - @StateObject @ObservableObject @EnvironmentObject](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EC%9D%B4%EC%A4%80%EB%B3%B5%5D-Data-Essentials-in-SwiftUI-%E2%80%90-@StateObject-@ObservableObject-@EnvironmentObject)
+- [[이준복] Data Flow Through SwiftUI ‐ @State, @Binding](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EC%9D%B4%EC%A4%80%EB%B3%B5%5D-Data-Flow-Through-SwiftUI-%E2%80%90-@State,-@Binding)
+- [[이준복] Data Essentials in SwiftUI - @StateObject, @ObservableObject, @EnvironmentObject](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EC%9D%B4%EC%A4%80%EB%B3%B5%5D-Data-Essentials-in-SwiftUI-%E2%80%90-@StateObject,-@ObservableObject,-@EnvironmentObject)
 - [[이준복] Demystify SwiftUI ‐ Identity](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EC%9D%B4%EC%A4%80%EB%B3%B5%5D-Demystify-SwiftUI-%E2%80%90-Identity)
 - [[이준복] Demystify SwiftUI ‐ Lifetime](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EC%9D%B4%EC%A4%80%EB%B3%B5%5D-Demystify-SwiftUI-%E2%80%90-Lifetime)
 - [[이준복] Demystify SwiftUI ‐ Dependency](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%EC%9D%B4%EC%A4%80%EB%B3%B5%5D-Demystify-SwiftUI-%E2%80%90-Dependency)
