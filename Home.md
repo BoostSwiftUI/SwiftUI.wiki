@@ -55,7 +55,7 @@
 - WWDC22 부터 Apple에서 한글 자막 지원
 
 # ✅ 함께 본 WWDC
-- 7월 30일
+- 8월 1일
   - [WWDC24 - Explore Swift performance](https://developer.apple.com/videos/play/wwdc2024/10217/)
 - 7월 25일
   - [WWDC23 - Demystify SwiftUI Performance](https://developer.apple.com/wwdc23/10160)
