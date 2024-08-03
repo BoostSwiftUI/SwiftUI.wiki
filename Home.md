@@ -50,7 +50,6 @@
 - [WWDC21 - Discover concurrency in SwiftUI](https://developer.apple.com/wwdc21/10019)
 - [WWDC20 - Introduction to SwiftUI](https://developer.apple.com/videos/play/wwdc2020/10119)
 - [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
-- [WWDC23 - Explore SwiftUI Animation](https://developer.apple.com/wwdc23/10156)
 - [WWDC23 - Discover Observation in SwiftUI](https://developer.apple.com/wwdc23/10149)
 - [WWDC16 - Understanding Swift Performance](https://developer.apple.com/videos/play/wwdc2016/416/)
 - [WWDC21 - Meet async/await in Swift](https://developer.apple.com/videos/play/wwdc2021/10132/)
@@ -62,6 +61,8 @@
 - WWDC22 부터 Apple에서 한글 자막 지원
 
 # ✅ 함께 본 WWDC
+- 8월 6일
+  - [WWDC23 - Explore SwiftUI Animation](https://developer.apple.com/wwdc23/10156)
 - 8월 1일
   - [WWDC24 - Explore Swift performance](https://developer.apple.com/videos/play/wwdc2024/10217/)
 - 7월 25일
