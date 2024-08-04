@@ -7,6 +7,8 @@
 - [Boost‐SwiftUI‐2024.07.18(목)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.18(%EB%AA%A9))
 - [Boost-SwiftUI-2024.07.23(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.23(화).md)
 - [Boost-SwiftUI-2024.07.25(목)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.25(목).md)
+- [Boost-SwiftUI-2024.07.30(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.30(화).md)
+- [Boost-SwiftUI-2024.08.01(목)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.08.01(목).md)
 
 # 📝 학습정리
 
