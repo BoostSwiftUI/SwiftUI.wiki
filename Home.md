@@ -47,6 +47,7 @@
 
 
 # 🍎 WWDC 영상 추천
+- [WWDC24 - Analyze heap memory](https://developer.apple.com/wwdc24/10173)
 - [WWDC19 - Building Custom views with SwiftUI](https://developer.apple.com/wwdc19/237)
 - [WWDC21 - Discover concurrency in SwiftUI](https://developer.apple.com/wwdc21/10019)
 - [WWDC20 - Introduction to SwiftUI](https://developer.apple.com/videos/play/wwdc2020/10119)
