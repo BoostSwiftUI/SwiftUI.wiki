@@ -47,16 +47,24 @@
 
 
 # 🍎 WWDC 영상 추천
+
+**Low Level**
+
 - [WWDC24 - Analyze heap memory](https://developer.apple.com/wwdc24/10173)
+- [WWDC16 - Understanding Swift Performance](https://developer.apple.com/wwdc16/416)
+
+**SwiftUI**
+
 - [WWDC19 - Building Custom views with SwiftUI](https://developer.apple.com/wwdc19/237)
-- [WWDC21 - Discover concurrency in SwiftUI](https://developer.apple.com/wwdc21/10019)
 - [WWDC20 - Introduction to SwiftUI](https://developer.apple.com/videos/play/wwdc2020/10119)
 - [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
 - [WWDC23 - Discover Observation in SwiftUI](https://developer.apple.com/wwdc23/10149)
-- [WWDC16 - Understanding Swift Performance](https://developer.apple.com/videos/play/wwdc2016/416/)
-- [WWDC21 - Meet async/await in Swift](https://developer.apple.com/videos/play/wwdc2021/10132/)
+- [WWDC21 - Discover concurrency in SwiftUI](https://developer.apple.com/wwdc21/10019)
+
+**Concurrency**
+
 - [WWDC21 - Explore structured concurrency in Swift](https://developer.apple.com/videos/play/wwdc2021/10134)
-- [WWDC21 - Discover concurrency in SwiftUI](https://developer.apple.com/videos/play/wwdc2021/10019/)
+- [WWDC21 - Meet async/await in Swift](https://developer.apple.com/videos/play/wwdc2021/10132/)
 
 ### 참고
   - [[WWDC 한글 자막 프로그램]](https://chromewebstore.google.com/detail/wwdc-%ED%95%9C%EA%B8%80-%EC%9E%90%EB%A7%89/maldceleendeilpfaoafibpahoopnnof?hl=ko)
