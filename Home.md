@@ -56,9 +56,9 @@
 **SwiftUI**
 
 - [WWDC19 - Building Custom views with SwiftUI](https://developer.apple.com/wwdc19/237)
+- [WWDC22 - Compose custom layouts with SwiftUI](https://developer.apple.com/videos/play/wwdc2022/10056/)
 - [WWDC20 - Introduction to SwiftUI](https://developer.apple.com/videos/play/wwdc2020/10119)
 - [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
-- [WWDC23 - Discover Observation in SwiftUI](https://developer.apple.com/wwdc23/10149)
 - [WWDC21 - Discover concurrency in SwiftUI](https://developer.apple.com/wwdc21/10019)
 
 **Concurrency**
@@ -72,7 +72,7 @@
 
 # ✅ 함께 본 WWDC
 - 8월 8일
-  - [WWDC22 - Compose custom layouts with SwiftUI](https://developer.apple.com/videos/play/wwdc2022/10056/)
+  - [WWDC23 - Discover Observation in SwiftUI](https://developer.apple.com/wwdc23/10149)
 - 8월 6일
   - [WWDC23 - Explore SwiftUI Animation](https://developer.apple.com/wwdc23/10156)
 - 8월 1일
