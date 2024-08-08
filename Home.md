@@ -61,7 +61,6 @@
 - [WWDC22 - Compose custom layouts with SwiftUI](https://developer.apple.com/videos/play/wwdc2022/10056/)
 - [WWDC20 - Introduction to SwiftUI](https://developer.apple.com/videos/play/wwdc2020/10119)
 - [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
-- [WWDC21 - Discover concurrency in SwiftUI](https://developer.apple.com/wwdc21/10019)
 
 **Concurrency**
 
@@ -73,6 +72,8 @@
 - WWDC22 부터 Apple에서 한글 자막 지원
 
 # ✅ 함께 본 WWDC
+- 8월 13일
+  - [WWDC21 - Discover concurrency in SwiftUI](https://developer.apple.com/wwdc21/10019)
 - 8월 8일
   - [WWDC23 - Discover Observation in SwiftUI](https://developer.apple.com/wwdc23/10149)
 - 8월 6일
