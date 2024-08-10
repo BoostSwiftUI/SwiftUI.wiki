@@ -1,6 +1,6 @@
 # What is Observation ?
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/135dea58-b0ce-476d-a375-9262cbb0ac3f/image.png)
+<img width="794" alt="1" src="https://github.com/user-attachments/assets/b344c0cf-494c-42e9-a6eb-5b97c8bf439a">
 
 **기본 데이터가 변경될 때 프레젠테이션을 업데이트하는 반응형 앱을 만듭니다.**
 
@@ -34,7 +34,7 @@ SwiftUI는 body가 실행될 때 Observable 타입에서 사용된 property의 �
 
 이 추적 정보를 이용해 특정 인스턴스에서 property의 다음변화가 언제 일어날지를 예측
 
-![스크린샷 2024-08-10 오후 6.53.42.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/905d2e81-79e0-4870-bbb4-94015cdf2b83/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-08-10_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_6.53.42.png)
+<img width="1512" alt="2" src="https://github.com/user-attachments/assets/170358f8-767a-4f07-a03e-045b71f814b4">
 
 DonutMenu의 body에서 model.donuts에 접근이 이루어져 SwiftUI가 donuts를 추적
 
@@ -86,7 +86,16 @@ orderCount는 orders에 접근했으므로 orders가 변경되면 view가 업데
 - SwiftUI는 프로퍼티의 접근을 추적, Observation에서 해당 프로퍼티가 언제 변할지 관찰 가능
 - 추적이 가능해지면 프로퍼티가 변할때 UI는 view의 body를 재계산 하면 끝
 
-![스크린샷 2024-08-10 오후 7.06.39.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/13a2b09a-721c-4a96-8815-f6a4f3ae55ef/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-08-10_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_7.06.39.png)
+
+<img width="637" alt="11" src="https://github.com/user-attachments/assets/aa179151-a688-4d49-94ed-1e33ce8216b4">
+<img width="1512" alt="10" src="https://github.com/user-attachments/assets/417114cd-b232-4423-8721-c72ed92ce580">
+<img width="1512" alt="9" src="https://github.com/user-attachments/assets/4aa1d61e-18fe-4ce2-b8c3-c4d2608999d5">
+<img width="1512" alt="8" src="https://github.com/user-attachments/assets/2dc1cf25-9046-4a05-9c61-f0dfecc87971">
+<img width="1512" alt="7" src="https://github.com/user-attachments/assets/e9b14ddd-5d54-47b3-9f19-b0fd3fb5a75b">
+<img width="1512" alt="6" src="https://github.com/user-attachments/assets/4f07cf03-ab3d-4779-8861-39bc4ca22106">
+<img width="1512" alt="5" src="https://github.com/user-attachments/assets/7796f836-d410-4443-b975-16607365d978">
+<img width="1512" alt="4" src="https://github.com/user-attachments/assets/d5691a51-ec9f-488f-9cfa-597e208c13c2">
+<img width="1512" alt="3" src="https://github.com/user-attachments/assets/09c0017c-cc60-4ca8-8935-3636baf8bbda">
 
 # SwiftUI property wrappers
 
