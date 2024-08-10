@@ -86,15 +86,6 @@ orderCount는 orders에 접근했으므로 orders가 변경되면 view가 업데
 - SwiftUI는 프로퍼티의 접근을 추적, Observation에서 해당 프로퍼티가 언제 변할지 관찰 가능
 - 추적이 가능해지면 프로퍼티가 변할때 UI는 view의 body를 재계산 하면 끝
 
-
-<img width="637" alt="11" src="https://github.com/user-attachments/assets/aa179151-a688-4d49-94ed-1e33ce8216b4">
-<img width="1512" alt="10" src="https://github.com/user-attachments/assets/417114cd-b232-4423-8721-c72ed92ce580">
-<img width="1512" alt="9" src="https://github.com/user-attachments/assets/4aa1d61e-18fe-4ce2-b8c3-c4d2608999d5">
-<img width="1512" alt="8" src="https://github.com/user-attachments/assets/2dc1cf25-9046-4a05-9c61-f0dfecc87971">
-<img width="1512" alt="7" src="https://github.com/user-attachments/assets/e9b14ddd-5d54-47b3-9f19-b0fd3fb5a75b">
-<img width="1512" alt="6" src="https://github.com/user-attachments/assets/4f07cf03-ab3d-4779-8861-39bc4ca22106">
-<img width="1512" alt="5" src="https://github.com/user-attachments/assets/7796f836-d410-4443-b975-16607365d978">
-<img width="1512" alt="4" src="https://github.com/user-attachments/assets/d5691a51-ec9f-488f-9cfa-597e208c13c2">
 <img width="1512" alt="3" src="https://github.com/user-attachments/assets/09c0017c-cc60-4ca8-8935-3636baf8bbda">
 
 # SwiftUI property wrappers
@@ -107,7 +98,7 @@ SwiftUI의 핵심 프로퍼티 래퍼 3가지는 State, Environment, Bindable
 
 model안에 view 전용 상태를 저장해야할 때 사용
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/2cd3910d-76fa-455e-ac20-181664427aac/image.png)
+<img width="1512" alt="4" src="https://github.com/user-attachments/assets/d5691a51-ec9f-488f-9cfa-597e208c13c2">
 
 donutToAdd는 소속된 donutListView의 view의 수명 동안만 관리 
 
@@ -117,7 +108,7 @@ Environment는 각 값을 어디에서든 접근 가능하게 만들어 줌 → 
 
 observable 타입이 Environment와 잘 맞는데 observable은 접근을 추적하여 업데이트 하기  때문에 여러곳에서 공유하는 Environment와 잘 맞음
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/0fabe0be-a782-457a-8e29-5a1472801cca/image.png)
+<img width="1512" alt="5" src="https://github.com/user-attachments/assets/7796f836-d410-4443-b975-16607365d978">
 
 FoodTruckMenuView의 body를 불러올 때 Observable 타입의 Account의 userName에 접근하게 됨
 
@@ -131,7 +122,7 @@ userName이 변경되면 FoodTruckMenuView의 body도 업데이트
 
 래핑된 Bindable 프로퍼티에서 바인딩을 만드는 방법은 굉장히 쉬운데 $구문을 사용해 프로퍼티에 바인딩을 만들면 됨 
 
-![스크린샷 2024-08-10 오후 7.29.37.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/0f872f59-14dc-4a1a-85c5-224ca962fde5/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-08-10_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_7.29.37.png)
+<img width="1512" alt="6" src="https://github.com/user-attachments/assets/4f07cf03-ab3d-4779-8861-39bc4ca22106">
 
 모델이 view로 있어야 한다면 → `@State` 
 
@@ -141,15 +132,15 @@ userName이 변경되면 FoodTruckMenuView의 body도 업데이트
 
 셋 다 아니라면 `var`
 
-![스크린샷 2024-08-10 오후 7.31.08.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/62001aa5-7a61-4dc2-9da1-8fb42be55c59/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-08-10_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_7.31.08.png)
+<img width="1512" alt="7" src="https://github.com/user-attachments/assets/e9b14ddd-5d54-47b3-9f19-b0fd3fb5a75b">
 
 # Advanced uses
 
 SwiftUI는 프로퍼티 접근을 인스턴스마다 추적하기 때문에 Observable 모델이 포함된 어떤 타입도 사용될 수 있음
 
 ## Example
+<img width="1512" alt="8" src="https://github.com/user-attachments/assets/2dc1cf25-9046-4a05-9c61-f0dfecc87971">
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/abca0d60-3b79-4d8f-9bad-ed4f6bad4230/image.png)
 
 DonutList는 donuts 배열을 가지고 있는데 이 배열은 모두 `@Observable` 
 
@@ -164,8 +155,7 @@ Donut의 name이 하나라도 변경되면 SwiftUI는  언제 뷰를 무효화�
 이 경우엔 프로퍼티에 접근과 변경이 언제 이루어졌는지 Observation에 전달해주기만 하면 됨
 
 ### Manual Observation
-
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/dd9ec61e-4884-49d6-83ec-a5c4c6c0ef4f/image.png)
+<img width="1512" alt="9" src="https://github.com/user-attachments/assets/4aa1d61e-18fe-4ce2-b8c3-c4d2608999d5">
 
 access point를 수동으로 고쳐서 someNonObservableLocation의 name을 저장하게 해줌
 
@@ -179,7 +169,8 @@ access point를 수동으로 고쳐서 someNonObservableLocation의 name을 저�
 - 연산 프로퍼티에 다른 저장 프로퍼티를 사용하여도 Observation이 잘 작동하게 됨
 - 하지만 드물게 Observation이 작동하지 않으면 직접 구현하여 프로퍼티의 접근과 변경이 언제 일어나는지만 알려주면 됨
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/acfeaf97-49db-40cb-9f5b-872b0db56171/91289400-1838-4483-b0f9-ce84907e1ead/image.png)
+<img width="637" alt="11" src="https://github.com/user-attachments/assets/aa179151-a688-4d49-94ed-1e33ce8216b4">
+<img width="1512" alt="10" src="https://github.com/user-attachments/assets/417114cd-b232-4423-8721-c72ed92ce580">
 
 # @ObservableObject
 
