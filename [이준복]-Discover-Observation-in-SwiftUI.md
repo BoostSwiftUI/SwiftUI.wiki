@@ -169,7 +169,7 @@ access point를 수동으로 고쳐서 someNonObservableLocation의 name을 저�
 - 연산 프로퍼티에 다른 저장 프로퍼티를 사용하여도 Observation이 잘 작동하게 됨
 - 하지만 드물게 Observation이 작동하지 않으면 직접 구현하여 프로퍼티의 접근과 변경이 언제 일어나는지만 알려주면 됨
 
-<img width="637" alt="10" src="https://github.com/user-attachments/assets/aa179151-a688-4d49-94ed-1e33ce8216b4">
+<img width="500" alt="10" src="https://github.com/user-attachments/assets/aa179151-a688-4d49-94ed-1e33ce8216b4">
 
 
 # @ObservableObject
