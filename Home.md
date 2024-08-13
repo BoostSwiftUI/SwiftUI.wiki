@@ -1,16 +1,16 @@
 # 👊🏻 SwiftUI 뿌수기
 # ✍🏻 스터디 요약
-- [Boost-SwiftUI-2024.07.04(목)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.04(%EB%AA%A9))
-- [Boost-SwiftUI-2024.07.09(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.09(%ED%99%94))
-- [Boost-SwiftUI-2024.07.11(목)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.11(%EB%AA%A9))
-- [Boost-SwiftUI-2024.07.16(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.16(%ED%99%94))
-- [Boost‐SwiftUI‐2024.07.18(목)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.18(%EB%AA%A9))
-- [Boost-SwiftUI-2024.07.23(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.23(화).md)
-- [Boost-SwiftUI-2024.07.25(목)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.25(목).md)
-- [Boost-SwiftUI-2024.07.30(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.30(화).md)
-- [Boost-SwiftUI-2024.08.01(목)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.08.01(목).md)
-- [Boost-SwiftUI-2024.08.06(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.08.06(화).md)
 - Boost-SwiftUI-2024.08.08(목) (기록 없음😭)
+- [Boost-SwiftUI-2024.08.06(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.08.06(화).md)
+- [Boost-SwiftUI-2024.08.01(목)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.08.01(목).md)
+- [Boost-SwiftUI-2024.07.30(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.30(화).md)
+- [Boost-SwiftUI-2024.07.25(목)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.25(목).md)
+- [Boost-SwiftUI-2024.07.23(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.23(화).md)
+- [Boost‐SwiftUI‐2024.07.18(목)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.18(%EB%AA%A9))
+- [Boost-SwiftUI-2024.07.16(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.16(%ED%99%94))
+- [Boost-SwiftUI-2024.07.11(목)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.11(%EB%AA%A9))
+- [Boost-SwiftUI-2024.07.09(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.09(%ED%99%94))
+- [Boost-SwiftUI-2024.07.04(목)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.07.04(%EB%AA%A9))
 
 # 📝 학습정리
 `- [[이름] 제목](링크)`
@@ -75,22 +75,18 @@
 - WWDC22 부터 Apple에서 한글 자막 지원
 
 # ✅ 함께 본 WWDC
+- 8월 13일
+  - [WWDC21 - Discover concurrency in SwiftUI](https://developer.apple.com/wwdc21/10019)
+- 8월 8일
+  - [WWDC23 - Discover Observation in SwiftUI](https://developer.apple.com/wwdc23/10149)
+- 8월 6일
+  - [WWDC23 - Explore SwiftUI Animation](https://developer.apple.com/wwdc23/10156)
+- 8월 1일
+  - [WWDC24 - Explore Swift performance](https://developer.apple.com/videos/play/wwdc2024/10217/)
+- 7월 25일
+  - [WWDC23 - Demystify SwiftUI Performance](https://developer.apple.com/wwdc23/10160)
+- 7월 18일
+  - [WWDC21 - Demystify SwiftUI](https://developer.apple.com/wwdc21/10022)
 - 7월 11일
   - [WWDC19 - Data Flow Through SwiftUI](https://developer.apple.com/wwdc19/226)
   - [WWDC20 - Data Essentials in SwiftUI](https://developer.apple.com/wwdc20/10040)
-- 7월 18일
-  - [WWDC21 - Demystify SwiftUI](https://developer.apple.com/wwdc21/10022)
-- 7월 25일
-  - [WWDC23 - Demystify SwiftUI Performance](https://developer.apple.com/wwdc23/10160)
-- 8월 1일
-  - [WWDC24 - Explore Swift performance](https://developer.apple.com/videos/play/wwdc2024/10217/)
-- 8월 6일
-  - [WWDC23 - Explore SwiftUI Animation](https://developer.apple.com/wwdc23/10156)
-- 8월 8일
-  - [WWDC23 - Discover Observation in SwiftUI](https://developer.apple.com/wwdc23/10149)
-- 8월 13일
-  - [WWDC21 - Discover concurrency in SwiftUI](https://developer.apple.com/wwdc21/10019)
-
-
-
-
