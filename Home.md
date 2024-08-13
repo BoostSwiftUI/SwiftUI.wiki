@@ -61,7 +61,6 @@
 
 - [WWDC23 - Beyond scroll views](https://youtu.be/PbyyEQLpX_Y?si=R8Ae7z4tu4pso3aT)
 - [WWDC23 - Wind your way through advanced animations in SwiftUI](https://youtu.be/NFmQjc7ia4Y?si=HAhMk2xhvXkL8AqR)
-- [WWDC19 - Building Custom views with SwiftUI](https://developer.apple.com/wwdc19/237)
 - [WWDC22 - Compose custom layouts with SwiftUI](https://developer.apple.com/videos/play/wwdc2022/10056/)
 - [WWDC20 - Introduction to SwiftUI](https://developer.apple.com/videos/play/wwdc2020/10119)
 - [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
@@ -76,6 +75,8 @@
 - WWDC22 부터 Apple에서 한글 자막 지원
 
 # ✅ 함께 본 WWDC
+- 8월 16일
+  - [WWDC19 - Building Custom views with SwiftUI](https://developer.apple.com/wwdc19/237)
 - 8월 13일
   - [WWDC21 - Discover concurrency in SwiftUI](https://developer.apple.com/wwdc21/10019)
 - 8월 8일
