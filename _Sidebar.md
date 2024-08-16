@@ -49,7 +49,8 @@
 
 
 # ✅ 함께 본 WWDC
-
+- 8월 20일
+  - [WWDC21 - Explore structured concurrency in Swift](https://developer.apple.com/videos/play/wwdc2021/10134)
 - 8월 16일
   - [WWDC19 - Building Custom views with SwiftUI](https://developer.apple.com/wwdc19/237)
 - 8월 13일
