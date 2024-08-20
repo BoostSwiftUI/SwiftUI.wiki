@@ -4,6 +4,8 @@
 하지만 현재 언어에서는 이런 것들을 지원해줌. Swift Task(비동기)도 비슷한 형태로 지원해줌
 
 
+<br/><br/>
+
 # Structured  Control-flow can be sequenced
 
 - 이렇게 Structured 한 Code는 top to bottom 으로 진행됨(읽어짐)
@@ -12,7 +14,7 @@
 - async/await을 활용하면 Structured한 코드를 만들 수 있음.
 
 
-
+<br/><br/>
 
 # Sequential bindings vs Concurrent bindings
 |Sequential bindings|Concurrent bindings|
@@ -72,6 +74,8 @@ func fetchThumbnails(for ids: [String]) async throws -> [String: UIImage] {
 }
 ```
 
+<br/><br/>
+
 # GroupTask (비동기 병렬 처리 방법)
 
 ```swift
@@ -110,6 +114,8 @@ func fetchThumbnails(for ids: [String]) async throws -> [String: UIImage] {
 
 - Data Race를 막기 위해서, Swift는 Static Checking 제공
 - 클로저 결과를 넘길 때 Sendable을 채택하면 좋음.
+
+<br/><br/>
 
 # Unstructred tasks
 
