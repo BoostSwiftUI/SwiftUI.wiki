@@ -75,7 +75,6 @@
 
 **Concurrency**
 
-- [WWDC23 - Beyond the basics of structured concurrency](https://developer.apple.com/wwdc23/10170)
 - [WWDC21 - Swift Concurrency: Behind the scenes](https://developer.apple.com/wwdc21/10254)
 - [WWDC21 - Meet async/await in Swift](https://developer.apple.com/videos/play/wwdc2021/10132/)
 
@@ -84,6 +83,8 @@
 - WWDC22 부터 Apple에서 한글 자막 지원
 
 # ✅ 함께 본 WWDC
+- 8월 22일
+  - [WWDC23 - Beyond the basics of structured concurrency](https://developer.apple.com/wwdc23/10170)
 - 8월 20일
   - [WWDC21 - Explore structured concurrency in Swift](https://developer.apple.com/videos/play/wwdc2021/10134)
 - 8월 16일
