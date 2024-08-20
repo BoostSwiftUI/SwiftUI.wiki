@@ -54,6 +54,8 @@
 
 
 # ✅ 함께 본 WWDC
+- 8월 22일
+  - [WWDC23 - Beyond the basics of structured concurrency](https://developer.apple.com/wwdc23/10170)
 - 8월 20일
   - [WWDC21 - Explore structured concurrency in Swift](https://developer.apple.com/videos/play/wwdc2021/10134)
 - 8월 16일
