@@ -117,7 +117,7 @@ func fetchThumbnails(for ids: [String]) async throws -> [String: UIImage] {
 
 <br/><br/>
 
-# Unstructred tasks
+# Unstructured tasks
 
 - Not all tasks fit a strucutured pattern (uikit, appkit delegate)
 - some Tasks need to launch from non-async contexts
