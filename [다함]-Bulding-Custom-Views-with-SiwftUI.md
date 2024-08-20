@@ -13,6 +13,8 @@
 4. SwiftUI rounds coordinates to nearest pixel
     - 프레임 워크가 알아서 해줌
 
+<br/><br/>
+
 # Example
 
 ![image](https://github.com/user-attachments/assets/c6f1c553-97eb-4a09-96cb-dddb01a325f1)
@@ -25,7 +27,7 @@
 6. 배경 뷰는 최종적으로 그 크기를 루트 뷰(root view)에게 보고하고, 루트 뷰는 이전과 마찬가지로 배경 뷰를 중앙에 배치합니다.
 
 
-
+<br/><br/>
 
 
 # SwiftUI에서의 Frame
@@ -33,6 +35,7 @@
 - 이 frame은 자식 뷰에게 고정된 치수를 제안하지만, 다른 모든 뷰와 마찬가지로 자식 뷰는 결국 자신의 크기를 선택합니다.
 
 
+<br/><br/>
 
 # layout priority
 
