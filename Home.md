@@ -83,7 +83,7 @@
 ### 참고
 - [[WWDC 한글 자막 프로그램]](https://chromewebstore.google.com/detail/wwdc-%ED%95%9C%EA%B8%80-%EC%9E%90%EB%A7%89/maldceleendeilpfaoafibpahoopnnof?hl=ko)
 - WWDC22 부터 Apple에서 한글 자막 지원
-- [LLDB를 이용한 WWDC 추천 및 검색 사이트](https://askwwdc.com/q/1600)
+- [LLDB를 이용한 WWDC 추천 및 검색 사이트](https://askwwdc.com/)
 
 # ✅ 함께 본 WWDC
 - 8월 22일, 8월 27일
