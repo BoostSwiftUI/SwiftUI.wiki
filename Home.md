@@ -66,6 +66,7 @@
 - [WWDC18 - iOS Memory Deep Dive](https://developer.apple.com/videos/play/wwdc2018/416)
 - [WWDC24 - Analyze heap memory](https://developer.apple.com/wwdc24/10173)
 - [WWDC16 - Understanding Swift Performance](https://developer.apple.com/wwdc16/416)
+- [WWDC22 - Demystify parallelization in Xcode builds](https://developer.apple.com/videos/play/wwdc2022/110364/)
 
 **SwiftUI**
 
