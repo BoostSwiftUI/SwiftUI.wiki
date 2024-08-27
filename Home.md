@@ -85,7 +85,7 @@
 - WWDC22 부터 Apple에서 한글 자막 지원
 
 # ✅ 함께 본 WWDC
-- 8월 22일
+- 8월 22일, 8월 27일
   - [WWDC23 - Beyond the basics of structured concurrency](https://developer.apple.com/wwdc23/10170)
 - 8월 20일
   - [WWDC21 - Explore structured concurrency in Swift](https://developer.apple.com/videos/play/wwdc2021/10134)
