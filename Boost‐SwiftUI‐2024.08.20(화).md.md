@@ -1,5 +1,5 @@
 ## 원본 텍스트 파일
-{파일}
+[Boost-SwiftUI-2024.08.20.txt](https://github.com/user-attachments/files/16811475/Boost-SwiftUI-2024.08.20.txt)
 
 ---
 
