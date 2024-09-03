@@ -73,7 +73,6 @@
 
 **SwiftUI**
 
-- [WWDC23 - Beyond scroll views](https://developer.apple.com/videos/play/wwdc2023/10159/)
 - [WWDC23 - Wind your way through advanced animations in SwiftUI](https://youtu.be/NFmQjc7ia4Y?si=HAhMk2xhvXkL8AqR)
 - [WWDC20 - Introduction to SwiftUI](https://developer.apple.com/videos/play/wwdc2020/10119)
 - [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
@@ -89,6 +88,8 @@
 - [LLDB를 이용한 WWDC 추천 및 검색 사이트](https://askwwdc.com/)
 
 # ✅ 함께 본 WWDC
+- 9월 5일
+  - [WWDC23 - Beyond scroll views](https://developer.apple.com/videos/play/wwdc2023/10159/)
 - 9월 3일
   - (필수) [WWDC22 - Eliminate data races using Swift Concurrency](https://developer.apple.com/kr/videos/play/wwdc2022/110351/)
   - (선택) [WWDC21 - Protect mutable state with Swift actors](https://developer.apple.com/wwdc21/10133)
