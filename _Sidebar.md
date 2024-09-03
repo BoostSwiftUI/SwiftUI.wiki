@@ -57,7 +57,12 @@
 
 
 # ✅ 함께 본 WWDC
-- 8월 22일
+- 9월 3일
+  - (필수) [WWDC22 - Eliminate data races using Swift Concurrency](https://developer.apple.com/kr/videos/play/wwdc2022/110351/)
+  - (선택) [WWDC21 - Protect mutable state with Swift actors](https://developer.apple.com/wwdc21/10133)
+- 8월 29일
+  - [WWDC22 - Compose custom layouts with SwiftUI](https://developer.apple.com/videos/play/wwdc2022/10056/)
+- 8월 22일, 8월 27일
   - [WWDC23 - Beyond the basics of structured concurrency](https://developer.apple.com/wwdc23/10170)
 - 8월 20일
   - [WWDC21 - Explore structured concurrency in Swift](https://developer.apple.com/videos/play/wwdc2021/10134)
