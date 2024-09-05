@@ -75,6 +75,7 @@
 
 **SwiftUI**
 
+- [WWDC22 - The craft of SwiftUI API design: Progressive disclosure](https://developer.apple.com/wwdc22/10059)
 - [WWDC23 - Wind your way through advanced animations in SwiftUI](https://youtu.be/NFmQjc7ia4Y?si=HAhMk2xhvXkL8AqR)
 - [WWDC20 - Introduction to SwiftUI](https://developer.apple.com/videos/play/wwdc2020/10119)
 - [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
