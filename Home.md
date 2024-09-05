@@ -72,7 +72,6 @@
 - [WWDC18 - iOS Memory Deep Dive](https://developer.apple.com/videos/play/wwdc2018/416)
 - [WWDC24 - Analyze heap memory](https://developer.apple.com/wwdc24/10173)
 - [WWDC16 - Understanding Swift Performance](https://developer.apple.com/wwdc16/416)
-- [WWDC22 - Demystify parallelization in Xcode builds](https://developer.apple.com/videos/play/wwdc2022/110364/)
 
 **SwiftUI**
 
@@ -91,6 +90,8 @@
 - [LLDB를 이용한 WWDC 추천 및 검색 사이트](https://askwwdc.com/)
 
 # ✅ 함께 본 WWDC
+- 9월 10일
+  - [WWDC22 - Demystify parallelization in Xcode builds](https://developer.apple.com/videos/play/wwdc2022/110364/)
 - 9월 5일
   - [WWDC23 - Beyond scroll views](https://developer.apple.com/videos/play/wwdc2023/10159/)
 - 9월 3일
