@@ -60,6 +60,10 @@
 
 
 # ✅ 함께 본 WWDC
+- 9월 10일
+  - [WWDC22 - Demystify parallelization in Xcode builds](https://developer.apple.com/videos/play/wwdc2022/110364/)
+- 9월 5일
+  - [WWDC23 - Beyond scroll views](https://developer.apple.com/videos/play/wwdc2023/10159/)
 - 9월 3일
   - [WWDC22 - Eliminate data races using Swift Concurrency](https://developer.apple.com/kr/videos/play/wwdc2022/110351/)
 - 8월 29일
