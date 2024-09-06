@@ -69,9 +69,11 @@
 # 🍎 WWDC 영상 추천
 
 **Low Level**
+
 - [WWDC18 - iOS Memory Deep Dive](https://developer.apple.com/videos/play/wwdc2018/416)
 - [WWDC24 - Analyze heap memory](https://developer.apple.com/wwdc24/10173)
 - [WWDC16 - Understanding Swift Performance](https://developer.apple.com/wwdc16/416)
+- [WWDC24 - Demystify explicitly built modules](https://developer.apple.com/wwdc24/10171)
 
 **SwiftUI**
 
