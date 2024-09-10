@@ -74,6 +74,8 @@
 - [WWDC24 - Analyze heap memory](https://developer.apple.com/wwdc24/10173)
 - [WWDC24 - Demystify explicitly built modules](https://developer.apple.com/wwdc24/10171)
 - [WWDC22 - Link fast: Improve build and launch times](https://developer.apple.com/videos/play/wwdc2022/110362/)
+- [WWDC22 - Demystify parallelization in Xcode builds](https://developer.apple.com/videos/play/wwdc2022/110364/)
+- [WWDC23 - Meet mergeable libraries](https://developer.apple.com/videos/play/wwdc2023/10268)
 
 **Swift**
 - [WWDC16 - Understanding Swift Performance](https://developer.apple.com/wwdc16/416)
