@@ -90,6 +90,7 @@
 - [WWDC20 - Introduction to SwiftUI](https://developer.apple.com/videos/play/wwdc2020/10119)
 - [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
 - [WWDC24 - What’s new in SwiftUI](https://developer.apple.com/videos/play/wwdc2024/10144/)
+- [WWDC23 - Meet ActivityKit](https://developer.apple.com/videos/play/wwdc2023/10184/)
 
 **Concurrency**
 
