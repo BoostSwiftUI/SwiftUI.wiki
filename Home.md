@@ -91,11 +91,13 @@
 - [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
 - [WWDC24 - What’s new in SwiftUI](https://developer.apple.com/videos/play/wwdc2024/10144/)
 - [WWDC23 - Meet ActivityKit](https://developer.apple.com/videos/play/wwdc2023/10184/)
+- [WWDC23 - Bring widgets to life]( https://developer.apple.com/videos/play/wwdc2023/10028/)
 
 **Concurrency**
 
 - [WWDC21 - Swift Concurrency: Behind the scenes](https://developer.apple.com/wwdc21/10254)
 - [WWDC21 - Meet async/await in Swift](https://developer.apple.com/videos/play/wwdc2021/10132/)
+
 
 ### ✍️ 아티클 추천
 - [Modular Architecture on iOS and macOS](https://github.com/CyrilCermak/modular_architecture_on_ios)
