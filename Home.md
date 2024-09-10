@@ -93,6 +93,7 @@
 - [WWDC24 - What’s new in SwiftUI](https://developer.apple.com/videos/play/wwdc2024/10144/)
 - [WWDC23 - Meet ActivityKit](https://developer.apple.com/videos/play/wwdc2023/10184/)
 - [WWDC23 - Bring widgets to life]( https://developer.apple.com/videos/play/wwdc2023/10028/)
+- [WWDC23 - Bring widgets to new places](https://developer.apple.com/videos/play/wwdc2023/10027/)
 
 **Concurrency**
 
