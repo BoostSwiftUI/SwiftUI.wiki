@@ -85,7 +85,6 @@
 
 **SwiftUI**
 
-- [WWDC22 - The craft of SwiftUI API design: Progressive disclosure](https://developer.apple.com/wwdc22/10059)
 - [WWDC23 - Wind your way through advanced animations in SwiftUI](https://youtu.be/NFmQjc7ia4Y?si=HAhMk2xhvXkL8AqR)
 - [WWDC20 - Introduction to SwiftUI](https://developer.apple.com/videos/play/wwdc2020/10119)
 - [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
@@ -109,6 +108,8 @@
 - [LLDB를 이용한 WWDC 추천 및 검색 사이트](https://askwwdc.com/)
 
 # ✅ 함께 본 WWDC
+- 9월 12일 (토의 생략)
+  - [WWDC22 - The craft of SwiftUI API design: Progressive disclosure](https://developer.apple.com/wwdc22/10059)
 - 9월 10일
   - [WWDC22 - Demystify parallelization in Xcode builds](https://developer.apple.com/videos/play/wwdc2022/110364/)
 - 9월 5일
