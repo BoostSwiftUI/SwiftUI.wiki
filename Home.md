@@ -96,6 +96,9 @@
 - [WWDC21 - Swift Concurrency: Behind the scenes](https://developer.apple.com/wwdc21/10254)
 - [WWDC21 - Meet async/await in Swift](https://developer.apple.com/videos/play/wwdc2021/10132/)
 
+### ✍️ 아티클 추천
+- [Modular Architecture on iOS and macOS](https://github.com/CyrilCermak/modular_architecture_on_ios)
+
 ### 참고
 - [[WWDC 한글 자막 프로그램]](https://chromewebstore.google.com/detail/wwdc-%ED%95%9C%EA%B8%80-%EC%9E%90%EB%A7%89/maldceleendeilpfaoafibpahoopnnof?hl=ko)
 - WWDC22 부터 Apple에서 한글 자막 지원
