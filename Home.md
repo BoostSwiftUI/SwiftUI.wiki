@@ -108,7 +108,7 @@
 
 # ✅ 함께 본 WWDC
 - 9월 19일
-  - [WWDC23 - Bring widgets to life]( https://developer.apple.com/videos/play/wwdc2023/10028/)
+  - [WWDC23 - Bring widgets to life](https://developer.apple.com/videos/play/wwdc2023/10028/)
 - 9월 12일 (토의 생략)
   - [WWDC22 - The craft of SwiftUI API design: Progressive disclosure](https://developer.apple.com/wwdc22/10059)
 - 9월 10일
