@@ -90,7 +90,6 @@
 - [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
 - [WWDC24 - What’s new in SwiftUI](https://developer.apple.com/videos/play/wwdc2024/10144/)
 - [WWDC23 - Meet ActivityKit](https://developer.apple.com/videos/play/wwdc2023/10184/)
-- [WWDC23 - Bring widgets to life]( https://developer.apple.com/videos/play/wwdc2023/10028/)
 - [WWDC23 - Bring widgets to new places](https://developer.apple.com/videos/play/wwdc2023/10027/)
 
 **Concurrency**
@@ -108,6 +107,8 @@
 - [LLDB를 이용한 WWDC 추천 및 검색 사이트](https://askwwdc.com/)
 
 # ✅ 함께 본 WWDC
+- 9월 19일
+  - [WWDC23 - Bring widgets to life]( https://developer.apple.com/videos/play/wwdc2023/10028/)
 - 9월 12일 (토의 생략)
   - [WWDC22 - The craft of SwiftUI API design: Progressive disclosure](https://developer.apple.com/wwdc22/10059)
 - 9월 10일
