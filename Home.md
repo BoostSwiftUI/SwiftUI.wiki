@@ -72,9 +72,14 @@
 
 - [WWDC18 - iOS Memory Deep Dive](https://developer.apple.com/videos/play/wwdc2018/416)
 - [WWDC24 - Analyze heap memory](https://developer.apple.com/wwdc24/10173)
-- [WWDC16 - Understanding Swift Performance](https://developer.apple.com/wwdc16/416)
 - [WWDC24 - Demystify explicitly built modules](https://developer.apple.com/wwdc24/10171)
+- [WWDC22 - Link fast: Improve build and launch times](https://developer.apple.com/videos/play/wwdc2022/110362/)
+
+**Swift**
+- [WWDC16 - Understanding Swift Performance](https://developer.apple.com/wwdc16/416)
 - [WWDC24 - Consume noncopyable types in Swift](https://developer.apple.com/wwdc24/10170)
+- [WWDC24 - Migrate your app to Swift 6](https://developer.apple.com/videos/play/wwdc2024/10169/)
+- [WWDC24 - What’s new in Swift](https://developer.apple.com/videos/play/wwdc2024/10136/)
 
 **SwiftUI**
 
@@ -82,6 +87,7 @@
 - [WWDC23 - Wind your way through advanced animations in SwiftUI](https://youtu.be/NFmQjc7ia4Y?si=HAhMk2xhvXkL8AqR)
 - [WWDC20 - Introduction to SwiftUI](https://developer.apple.com/videos/play/wwdc2020/10119)
 - [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
+- [WWDC24 - What’s new in SwiftUI](https://developer.apple.com/videos/play/wwdc2024/10144/)
 
 **Concurrency**
 
