@@ -76,6 +76,7 @@
 - [WWDC24 - Demystify explicitly built modules](https://developer.apple.com/wwdc24/10171)
 - [WWDC22 - Link fast: Improve build and launch times](https://developer.apple.com/videos/play/wwdc2022/110362/)
 - [WWDC23 - Meet mergeable libraries](https://developer.apple.com/videos/play/wwdc2023/10268)
+- [WWDC19 - Binary Frameworks in Swift](https://developer.apple.com/videos/play/wwdc2019/416/)
 
 **Swift**
 - [WWDC16 - Understanding Swift Performance](https://developer.apple.com/wwdc16/416)
