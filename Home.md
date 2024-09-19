@@ -108,6 +108,8 @@
 - [LLDB를 이용한 WWDC 추천 및 검색 사이트](https://askwwdc.com/)
 
 # ✅ 함께 본 WWDC
+- 9월 24일
+  - [WWDC24 - Bring your app’s core features to users with App Intents](https://developer.apple.com/videos/play/wwdc2024/10210/)
 - 9월 19일
   - [WWDC23 - Bring widgets to life](https://developer.apple.com/videos/play/wwdc2023/10028/)
 - 9월 12일 (토의 생략)
