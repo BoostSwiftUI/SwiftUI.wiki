@@ -65,6 +65,16 @@
 
 
 # ✅ 함께 본 WWDC
+- 10월 8일
+  - [WWDC24 - What’s new in Swift](https://developer.apple.com/videos/play/wwdc2024/10136/)
+- 9월 26일
+  - [WWDC24 - What’s new in SwiftUI](https://developer.apple.com/videos/play/wwdc2024/10144/)
+- 9월 24일
+  - [WWDC24 - Bring your app’s core features to users with App Intents](https://developer.apple.com/videos/play/wwdc2024/10210/)
+- 9월 19일
+  - [WWDC23 - Bring widgets to life](https://developer.apple.com/videos/play/wwdc2023/10028/)
+- 9월 12일 (토의 생략)
+  - [WWDC22 - The craft of SwiftUI API design: Progressive disclosure](https://developer.apple.com/wwdc22/10059)
 - 9월 10일
   - [WWDC22 - Demystify parallelization in Xcode builds](https://developer.apple.com/videos/play/wwdc2022/110364/)
 - 9월 5일
