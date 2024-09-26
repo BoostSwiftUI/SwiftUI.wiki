@@ -84,7 +84,6 @@
 - [WWDC16 - Understanding Swift Performance](https://developer.apple.com/wwdc16/416)
 - [WWDC24 - Consume noncopyable types in Swift](https://developer.apple.com/wwdc24/10170)
 - [WWDC24 - Migrate your app to Swift 6](https://developer.apple.com/videos/play/wwdc2024/10169/)
-- [WWDC24 - What’s new in Swift](https://developer.apple.com/videos/play/wwdc2024/10136/)
 
 **SwiftUI**
 
@@ -109,6 +108,8 @@
 - [LLDB를 이용한 WWDC 추천 및 검색 사이트](https://askwwdc.com/)
 
 # ✅ 함께 본 WWDC
+- 10월 8일
+  - [WWDC24 - What’s new in Swift](https://developer.apple.com/videos/play/wwdc2024/10136/)
 - 9월 26일
   - [WWDC24 - What’s new in SwiftUI](https://developer.apple.com/videos/play/wwdc2024/10144/)
 - 9월 24일
