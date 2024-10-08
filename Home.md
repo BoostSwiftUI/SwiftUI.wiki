@@ -88,6 +88,7 @@
 - [WWDC24 - Migrate your app to Swift 6](https://developer.apple.com/videos/play/wwdc2024/10169/)
 - [WWDC24 - What’s new in Swift](https://developer.apple.com/videos/play/wwdc2024/10136/)
 - [WWDC24 - Meet Swift Testing](https://developer.apple.com/videos/play/wwdc2024/10179/)
+- [WWDC24 - Go further with Swift Testing](https://developer.apple.com/videos/play/wwdc2024/10195/)
 
 **SwiftUI**
 
