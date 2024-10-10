@@ -84,7 +84,6 @@
 
 **Swift**
 - [WWDC16 - Understanding Swift Performance](https://developer.apple.com/wwdc16/416)
-- [WWDC24 - Consume noncopyable types in Swift](https://developer.apple.com/wwdc24/10170)
 - [WWDC24 - Migrate your app to Swift 6](https://developer.apple.com/videos/play/wwdc2024/10169/)
 - [WWDC24 - What’s new in Swift](https://developer.apple.com/videos/play/wwdc2024/10136/)
 - [WWDC24 - Go further with Swift Testing](https://developer.apple.com/videos/play/wwdc2024/10195/)
@@ -112,6 +111,8 @@
 - [LLDB를 이용한 WWDC 추천 및 검색 사이트](https://askwwdc.com/)
 
 # ✅ 함께 본 WWDC
+- 10월 15일
+  - [WWDC24 - Consume noncopyable types in Swift](https://developer.apple.com/wwdc24/10170)
 - 10월 10일
   - [WWDC24 - Meet Swift Testing](https://developer.apple.com/videos/play/wwdc2024/10179/)
 - 9월 26일
