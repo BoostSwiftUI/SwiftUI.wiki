@@ -1,8 +1,3 @@
-### 원본 텍스트 파일
-[Boost-SwiftUI-Study-02.txt](https://github.com/user-attachments/files/16109820/Boost-SwiftUI-Study-02.txt)
-
----
-
 ### 0704 SwiftUI 스터디 요약
 - 2024.07.04 목 오후 9:04 ・ 74분 31초
 - 클로버노트를 이용해 회의 내용을 기록하고, GPT를 이용해 요약, 편집했습니다.
