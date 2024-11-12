@@ -115,8 +115,8 @@
 
 # ✅ 함께 본 WWDC
 - 11월 19일
-  - [WWDC16 - Understanding Swift Performance](https://developer.apple.com/wwdc16/416)
-  - [WWDC24 - Explore Swift performance](https://developer.apple.com/videos/play/wwdc2024/10217)
+  - (필수)[WWDC16 - Understanding Swift Performance](https://developer.apple.com/wwdc16/416)
+  - (선택)[WWDC24 - Explore Swift performance](https://developer.apple.com/videos/play/wwdc2024/10217)
 - 11월 12일
   - [WWDC24 - Demystify SwiftUI containers](https://developer.apple.com/videos/play/wwdc2024/10146)
 - 10월 15일
