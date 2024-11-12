@@ -1,5 +1,6 @@
 # 👊🏻 SwiftUI 뿌수기
 # ✍🏻 스터디 요약
+- [Boost-SwiftUI-2024.11.12(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.11.12(화).md)
 - 방학🌴 (2024.10.17 ~ 2024.10.31)
 - Boost-SwiftUI-2024.10.15(화) (간단 회의📅)
 - [Boost-SwiftUI-2024.10.10(목)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.10.10(목).md)
@@ -114,6 +115,8 @@
 - [LLDB를 이용한 WWDC 추천 및 검색 사이트](https://askwwdc.com/)
 
 # ✅ 함께 본 WWDC
+- 11월 12일
+  - [WWDC24 - Demystify SwiftUI containers](https://developer.apple.com/videos/play/wwdc2024/10146)
 - 10월 15일
   - [WWDC24 - Consume noncopyable types in Swift](https://developer.apple.com/wwdc24/10170)
 - 10월 10일
