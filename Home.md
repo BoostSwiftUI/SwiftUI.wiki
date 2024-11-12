@@ -87,7 +87,6 @@
 - [WWDC19 - Binary Frameworks in Swift](https://developer.apple.com/videos/play/wwdc2019/416/)
 
 **Swift**
-- [WWDC16 - Understanding Swift Performance](https://developer.apple.com/wwdc16/416)
 - [WWDC24 - Migrate your app to Swift 6](https://developer.apple.com/videos/play/wwdc2024/10169/)
 - [WWDC24 - What’s new in Swift](https://developer.apple.com/videos/play/wwdc2024/10136/)
 - [WWDC24 - Go further with Swift Testing](https://developer.apple.com/videos/play/wwdc2024/10195/)
@@ -116,6 +115,7 @@
 
 # ✅ 함께 본 WWDC
 - 11월 19일
+  - [WWDC16 - Understanding Swift Performance](https://developer.apple.com/wwdc16/416)
   - [WWDC24 - Explore Swift performance](https://developer.apple.com/videos/play/wwdc2024/10217)
 - 11월 12일
   - [WWDC24 - Demystify SwiftUI containers](https://developer.apple.com/videos/play/wwdc2024/10146)
