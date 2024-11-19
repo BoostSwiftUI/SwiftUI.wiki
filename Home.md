@@ -96,7 +96,6 @@
 
 - [WWDC23 - Wind your way through advanced animations in SwiftUI](https://youtu.be/NFmQjc7ia4Y?si=HAhMk2xhvXkL8AqR)
 - [WWDC20 - Introduction to SwiftUI](https://developer.apple.com/videos/play/wwdc2020/10119)
-- [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
 - [WWDC23 - Meet ActivityKit](https://developer.apple.com/videos/play/wwdc2023/10184/)
 - [WWDC23 - Bring widgets to new places](https://developer.apple.com/videos/play/wwdc2023/10027/)
 
@@ -119,6 +118,8 @@
 - [LLDB를 이용한 WWDC 추천 및 검색 사이트](https://askwwdc.com/)
 
 # ✅ 함께 본 WWDC
+- 11월 26일
+  - [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
 - 11월 19일
   - (필수)[WWDC16 - Understanding Swift Performance](https://developer.apple.com/wwdc16/416)
   - (선택)[WWDC24 - Explore Swift performance](https://developer.apple.com/videos/play/wwdc2024/10217)
