@@ -118,6 +118,8 @@
 - [LLDB를 이용한 WWDC 추천 및 검색 사이트](https://askwwdc.com/)
 
 # ✅ 함께 본 WWDC
+- 12월 3일
+  - [WWDC19 - Debugging in Xcode 11](https://developer.apple.com/videos/play/wwdc2019/412/)
 - 11월 26일
   - [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
 - 11월 19일
