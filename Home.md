@@ -120,7 +120,7 @@
 
 # ✅ 함께 본 WWDC
 - 12월 03일
-  - 
+  - [What’s new in App Intents](https://developer.apple.com/videos/play/wwdc2024/10134/)
 - 11월 26일
   - [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
 - 11월 19일
