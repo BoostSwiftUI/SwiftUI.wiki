@@ -1,5 +1,6 @@
 # 👊🏻 SwiftUI 뿌수기
 # ✍🏻 스터디 요약
+- [Boost-SwiftUI-2024.12.03(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.12.03(화).md)
 - [Boost-SwiftUI-2024.11.19(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.11.19(화).md)
 - [Boost-SwiftUI-2024.11.12(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.11.12(화).md)
 - 방학🌴 (2024.10.17 ~ 2024.10.31)
@@ -118,7 +119,7 @@
 - [LLDB를 이용한 WWDC 추천 및 검색 사이트](https://askwwdc.com/)
 
 # ✅ 함께 본 WWDC
-- 12월 3일
+- 12월 03일
   - [WWDC19 - Debugging in Xcode 11](https://developer.apple.com/videos/play/wwdc2019/412/)
 - 11월 26일
   - [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
