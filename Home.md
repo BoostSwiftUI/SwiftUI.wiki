@@ -120,7 +120,7 @@
 
 # ✅ 함께 본 WWDC
 - 12월 03일
-  - [WWDC19 - Debugging in Xcode 11](https://developer.apple.com/videos/play/wwdc2019/412/)
+  - 
 - 11월 26일
   - [WWDC19 - SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216)
 - 11월 19일
