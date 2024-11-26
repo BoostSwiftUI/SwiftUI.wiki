@@ -112,6 +112,7 @@
 **App Intents**
 
 - [WWDC24 - Bring your app’s core features to users with App Intents](https://developer.apple.com/videos/play/wwdc2024/10210)
+- [WWDC24 - What's new in App Intents](https://developer.apple.com/videos/play/wwdc2024/10134)
 
 
 ### ✍️ 아티클 추천
