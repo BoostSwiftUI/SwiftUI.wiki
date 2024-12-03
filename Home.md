@@ -81,7 +81,6 @@
 
 **Low Level**
 
-- [WWDC18 - iOS Memory Deep Dive](https://developer.apple.com/videos/play/wwdc2018/416)
 - [WWDC24 - Analyze heap memory](https://developer.apple.com/wwdc24/10173)
 - [WWDC24 - Demystify explicitly built modules](https://developer.apple.com/wwdc24/10171)
 - [WWDC22 - Link fast: Improve build and launch times](https://developer.apple.com/videos/play/wwdc2022/110362/)
@@ -124,6 +123,8 @@
 - [LLDB를 이용한 WWDC 추천 및 검색 사이트](https://askwwdc.com/)
 
 # ✅ 함께 본 WWDC
+- 12월 10일
+  - [WWDC18 - iOS Memory Deep Dive](https://developer.apple.com/videos/play/wwdc2018/416)
 - 12월 03일
   - [WWDC24 - What’s new in App Intents](https://developer.apple.com/videos/play/wwdc2024/10134/)
 - 11월 26일
