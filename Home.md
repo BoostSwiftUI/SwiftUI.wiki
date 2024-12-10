@@ -1,7 +1,7 @@
 # 👊🏻 SwiftUI 뿌수기
 # ✍🏻 스터디 요약
 - [Boost-SwiftUI-2024.12.10(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.12.10(화).md)
-- [Boost-SwiftUI-2024.12.03(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.12.03(화).md) (기록 없음😭)
+- Boost-SwiftUI-2024.12.03(화) (기록 없음😭)
 - [Boost-SwiftUI-2024.11.26(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.11.26(화).md)
 - [Boost-SwiftUI-2024.11.19(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.11.19(화).md)
 - [Boost-SwiftUI-2024.11.12(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.11.12(화).md)
