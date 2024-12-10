@@ -124,6 +124,8 @@
 - [LLDB를 이용한 WWDC 추천 및 검색 사이트](https://askwwdc.com/)
 
 # ✅ 함께 본 WWDC
+- 12월 17일
+  - [WWDC24 - Bring your app to Siri](https://developer.apple.com/videos/play/wwdc2024/10133)
 - 12월 10일
   - [WWDC18 - iOS Memory Deep Dive](https://developer.apple.com/videos/play/wwdc2018/416)
 - 12월 03일
