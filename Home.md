@@ -1,12 +1,13 @@
 # 👊🏻 SwiftUI 뿌수기
 # ✍🏻 스터디 요약
+- 겨울 방학☃️ (2024.12.24, 2024.12.31)
 - Boost-SwiftUI-2024.12.17(화) (기록 없음😭)
 - [Boost-SwiftUI-2024.12.10(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.12.10(화).md)
 - [Boost-SwiftUI-2024.12.03(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.12.03(화).md)
 - [Boost-SwiftUI-2024.11.26(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.11.26(화).md)
 - [Boost-SwiftUI-2024.11.19(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.11.19(화).md)
 - [Boost-SwiftUI-2024.11.12(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.11.12(화).md)
-- 방학🌴 (2024.10.17 ~ 2024.10.31)
+- 여름 방학🌴 (2024.10.17 ~ 2024.10.31)
 - Boost-SwiftUI-2024.10.15(화) (간단 회의📅)
 - [Boost-SwiftUI-2024.10.10(목)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.10.10(목).md)
 - [Boost-SwiftUI-2024.10.08(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.10.08(화).md)
