@@ -125,8 +125,12 @@
 - [LLDB를 이용한 WWDC 추천 및 검색 사이트](https://askwwdc.com/)
 
 # ✅ 함께 본 WWDC
+## 2025년
 - 1월 7일
   - [WWDC24 - Go further with Swift Testing](https://developer.apple.com/videos/play/wwdc2024/10195/)
+
+## 2024년
+
 - 12월 17일
   - [WWDC24 - Bring your app to Siri](https://developer.apple.com/videos/play/wwdc2024/10133)
 - 12월 10일
