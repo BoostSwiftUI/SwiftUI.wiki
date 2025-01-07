@@ -93,13 +93,13 @@
 - [WWDC19 - Binary Frameworks in Swift](https://developer.apple.com/videos/play/wwdc2019/416/)
 
 **Swift**
+- [WWDC24 - Migrate your app to Swift 6](https://developer.apple.com/videos/play/wwdc2024/10169/)
 - [WWDC24 - What’s new in Swift](https://developer.apple.com/videos/play/wwdc2024/10136/)
 
 **SwiftUI**
 
 - [WWDC23 - Wind your way through advanced animations in SwiftUI](https://youtu.be/NFmQjc7ia4Y?si=HAhMk2xhvXkL8AqR)
 - [WWDC20 - Introduction to SwiftUI](https://developer.apple.com/videos/play/wwdc2020/10119)
-- [WWDC23 - Meet ActivityKit](https://developer.apple.com/videos/play/wwdc2023/10184/)
 - [WWDC23 - Bring widgets to new places](https://developer.apple.com/videos/play/wwdc2023/10027/)
 
 **Concurrency**
@@ -128,7 +128,7 @@
 # ✅ 함께 본 WWDC
 ## 2025년
 - 1월 14일
-  - [WWDC24 - Migrate your app to Swift 6](https://developer.apple.com/videos/play/wwdc2024/10169/)
+  - [WWDC23 - Meet ActivityKit](https://developer.apple.com/videos/play/wwdc2023/10184/)
 - 1월 7일
   - [WWDC24 - Go further with Swift Testing](https://developer.apple.com/videos/play/wwdc2024/10195/)
 
