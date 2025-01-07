@@ -93,7 +93,6 @@
 - [WWDC19 - Binary Frameworks in Swift](https://developer.apple.com/videos/play/wwdc2019/416/)
 
 **Swift**
-- [WWDC24 - Migrate your app to Swift 6](https://developer.apple.com/videos/play/wwdc2024/10169/)
 - [WWDC24 - What’s new in Swift](https://developer.apple.com/videos/play/wwdc2024/10136/)
 
 **SwiftUI**
@@ -128,6 +127,8 @@
 
 # ✅ 함께 본 WWDC
 ## 2025년
+- 1월 14일
+  - [WWDC24 - Migrate your app to Swift 6](https://developer.apple.com/videos/play/wwdc2024/10169/)
 - 1월 7일
   - [WWDC24 - Go further with Swift Testing](https://developer.apple.com/videos/play/wwdc2024/10195/)
 
