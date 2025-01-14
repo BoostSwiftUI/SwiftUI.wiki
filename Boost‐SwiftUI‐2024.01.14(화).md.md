@@ -1,5 +1,5 @@
 ## 원본 텍스트 파일
-{파일}
+[2024.01.14(화).txt](https://github.com/user-attachments/files/18410744/2024.01.14.txt)
 
 ---
 
