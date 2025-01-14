@@ -87,7 +87,6 @@
 
 **Low Level**
 
-- [WWDC24 - Analyze heap memory](https://developer.apple.com/wwdc24/10173)
 - [WWDC24 - Demystify explicitly built modules](https://developer.apple.com/wwdc24/10171)
 - [WWDC22 - Link fast: Improve build and launch times](https://developer.apple.com/videos/play/wwdc2022/110362/)
 - [WWDC23 - Meet mergeable libraries](https://developer.apple.com/videos/play/wwdc2023/10268)
@@ -128,6 +127,8 @@
 
 # ✅ 함께 본 WWDC
 ## 2025년
+- 1월 21일
+  - [WWDC24 - Analyze heap memory](https://developer.apple.com/wwdc24/10173)
 - 1월 14일
   - [WWDC23 - Meet ActivityKit](https://developer.apple.com/videos/play/wwdc2023/10184/)
 - 1월 7일
