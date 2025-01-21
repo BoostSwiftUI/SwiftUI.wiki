@@ -112,11 +112,6 @@
 
 - [WWDC24 - Bring your machine learning and AI models to Apple silicon](https://developer.apple.com/videos/play/wwdc2024/10159)
 
-**App Intents**
-
-- [WWDC24 - Bring your app’s core features to users with App Intents](https://developer.apple.com/videos/play/wwdc2024/10210)
-
-
 ### ✍️ 아티클 추천
 - [Modular Architecture on iOS and macOS](https://github.com/CyrilCermak/modular_architecture_on_ios)
 
@@ -128,6 +123,8 @@
 
 # ✅ 함께 본 WWDC
 ## 2025년
+- 2월 4일
+  - [WWDC23 - Bring widgets to life](https://developer.apple.com/videos/play/wwdc2023/10028/)
 - 1월 21일
   - [WWDC24 - Analyze heap memory](https://developer.apple.com/wwdc24/10173)
 - 1월 14일
