@@ -109,6 +109,11 @@
 - [WWDC21 - Swift Concurrency: Behind the scenes](https://developer.apple.com/wwdc21/10254)
 - [WWDC21 - Meet async/await in Swift](https://developer.apple.com/videos/play/wwdc2021/10132/)
 
+**AI (CoreML)**
+
+- [[인퍼런스] WWDC24 - Deploy machine learning and AI models on-device with Core ML](https://developer.apple.com/videos/play/wwdc2024/10161)
+- [[트레이닝] WWDC24 - Train your machine learning and AI models on Apple GPUs](https://developer.apple.com/videos/play/wwdc2024/10160)
+
 ### ✍️ 아티클 추천
 - [Modular Architecture on iOS and macOS](https://github.com/CyrilCermak/modular_architecture_on_ios)
 
