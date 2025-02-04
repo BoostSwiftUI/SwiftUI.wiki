@@ -1,5 +1,6 @@
 # 👊🏻 SwiftUI 뿌수기
 # ✍🏻 스터디 요약
+- [Boost-SwiftUI-2024.02.04(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.02.04(화).md)
 - [Boost-SwiftUI-2024.01.21(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.01.21(화).md)
 - [Boost-SwiftUI-2024.01.14(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.01.14(화).md)
 - [Boost-SwiftUI-2024.01.07(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.01.07(화).md)
@@ -108,10 +109,6 @@
 - [WWDC21 - Swift Concurrency: Behind the scenes](https://developer.apple.com/wwdc21/10254)
 - [WWDC21 - Meet async/await in Swift](https://developer.apple.com/videos/play/wwdc2021/10132/)
 
-**AI**
-
-- [WWDC24 - Bring your machine learning and AI models to Apple silicon](https://developer.apple.com/videos/play/wwdc2024/10159)
-
 ### ✍️ 아티클 추천
 - [Modular Architecture on iOS and macOS](https://github.com/CyrilCermak/modular_architecture_on_ios)
 
@@ -123,6 +120,8 @@
 
 # ✅ 함께 본 WWDC
 ## 2025년
+- 2월 11일
+  - [WWDC24 - Bring your machine learning and AI models to Apple silicon](https://developer.apple.com/videos/play/wwdc2024/10159)
 - 2월 4일
   - [WWDC23 - Bring widgets to life](https://developer.apple.com/videos/play/wwdc2023/10028/)
 - 1월 21일
