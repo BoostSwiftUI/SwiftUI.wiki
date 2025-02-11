@@ -93,7 +93,6 @@
 - [WWDC24 - Demystify explicitly built modules](https://developer.apple.com/wwdc24/10171)
 - [WWDC22 - Link fast: Improve build and launch times](https://developer.apple.com/videos/play/wwdc2022/110362/)
 - [WWDC23 - Meet mergeable libraries](https://developer.apple.com/videos/play/wwdc2023/10268)
-- [WWDC19 - Binary Frameworks in Swift](https://developer.apple.com/videos/play/wwdc2019/416/)
 
 **Swift**
 - [WWDC24 - Migrate your app to Swift 6](https://developer.apple.com/videos/play/wwdc2024/10169/)
@@ -126,6 +125,8 @@
 
 # ✅ 함께 본 WWDC
 ## 2025년
+- 2월 18일
+  - [WWDC19 - Binary Frameworks in Swift](https://developer.apple.com/videos/play/wwdc2019/416/)
 - 2월 11일
   - [WWDC24 - Deploy machine learning and ai models on-device with Core ML](https://developer.apple.com/videos/play/wwdc2024/10161)
 - 2월 4일
