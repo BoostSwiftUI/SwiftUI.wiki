@@ -111,8 +111,8 @@
 
 **AI (CoreML)**
 
-- [[인퍼런스] WWDC24 - Deploy machine learning and AI models on-device with Core ML](https://developer.apple.com/videos/play/wwdc2024/10161)
 - [[트레이닝] WWDC24 - Train your machine learning and AI models on Apple GPUs](https://developer.apple.com/videos/play/wwdc2024/10160)
+- [WWDC24 - Bring your machine learning and AI models to Apple silicon](https://developer.apple.com/videos/play/wwdc2024/10159)
 
 ### ✍️ 아티클 추천
 - [Modular Architecture on iOS and macOS](https://github.com/CyrilCermak/modular_architecture_on_ios)
@@ -126,7 +126,7 @@
 # ✅ 함께 본 WWDC
 ## 2025년
 - 2월 11일
-  - [WWDC24 - Bring your machine learning and AI models to Apple silicon](https://developer.apple.com/videos/play/wwdc2024/10159)
+  - [WWDC24 - Deploy machine learning and ai models on-device with Core ML](https://developer.apple.com/videos/play/wwdc2024/10161)
 - 2월 4일
   - [WWDC23 - Bring widgets to life](https://developer.apple.com/videos/play/wwdc2023/10028/)
 - 1월 21일
