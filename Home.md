@@ -128,6 +128,8 @@
 
 # ✅ 함께 본 WWDC
 ## 2025년
+- 2월 25일
+   - [WWDC24 - Demystify explicitly built modules](https://developer.apple.com/wwdc24/10171)
 - 2월 18일
   - [WWDC19 - Binary Frameworks in Swift](https://developer.apple.com/videos/play/wwdc2019/416/)
 - 2월 11일
