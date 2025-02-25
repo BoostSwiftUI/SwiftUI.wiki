@@ -94,7 +94,6 @@
 - [WWDC23 - Meet mergeable libraries](https://developer.apple.com/videos/play/wwdc2023/10268)
 
 **Swift**
-- [WWDC24 - Migrate your app to Swift 6](https://developer.apple.com/videos/play/wwdc2024/10169/)
 - [WWDC24 - What’s new in Swift](https://developer.apple.com/videos/play/wwdc2024/10136/)
 
 **SwiftUI**
@@ -124,8 +123,10 @@
 
 # ✅ 함께 본 WWDC
 ## 2025년
+- 3월 4일
+  - [WWDC24 - Migrate your app to Swift 6](https://developer.apple.com/videos/play/wwdc2024/10169/)
 - 2월 25일
-   - [WWDC24 - Demystify explicitly built modules](https://developer.apple.com/wwdc24/10171)
+  - [WWDC24 - Demystify explicitly built modules](https://developer.apple.com/wwdc24/10171)
 - 2월 18일
   - [WWDC19 - Binary Frameworks in Swift](https://developer.apple.com/videos/play/wwdc2019/416/)
 - 2월 11일
