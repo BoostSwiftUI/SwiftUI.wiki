@@ -8,11 +8,11 @@
 
 ### **Lifetime**
 
-- SwiftUI가 뷰와 데이터의 **존재(existence)**를 시간에 따라 추적하는 방법
+- SwiftUI가 뷰와 데이터의 **존재(existence)** 를 시간에 따라 추적하는 방법
 
 ### **Dependency**
 
-- SwiftUI가 인터페이스를 업데이트해야하는 **시기(when)**와 이유**(why)**를 이해하는 방법
+- SwiftUI가 인터페이스를 업데이트해야하는 **시기(when)** 와 이유 **(why)** 를 이해하는 방법
 
 이 세 가지 개념을 통해 SwiftUI는 **변경해야할 사항(what needs to change)**, **시기(when)**, **방법(how)** 을 **결정**할 수 있어 결과적으로 동적인 사용자 인터페이스가 화면에 표시
 
