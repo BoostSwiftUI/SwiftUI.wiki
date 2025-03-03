@@ -4,7 +4,7 @@
 
 ### **Identity**
 
-- SwiftUI가 여러번의 업데이트 동안 **요소(element)**가 동일한것인지 다른것인지 **인식(recognize)**하는 방법
+- SwiftUI가 여러번의 업데이트 동안 **요소(element)** 가 동일한것인지 다른것인지 **인식(recognize)** 하는 방법
 
 ### **Lifetime**
 
