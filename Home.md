@@ -125,6 +125,8 @@
 
 # ✅ 함께 본 WWDC
 ## 2025년
+- 3월 11일
+  - [WWDC24 - Go beyond the window with SwiftUI](https://developer.apple.com/videos/play/wwdc2023/10111/)
 - 3월 4일
   - [WWDC24 - Migrate your app to Swift 6](https://developer.apple.com/videos/play/wwdc2024/10169/)
 - 2월 25일
