@@ -1,5 +1,6 @@
 # 👊🏻 SwiftUI 뿌수기
 # ✍🏻 스터디 요약
+- Boost-SwiftUI-2024.03.25(화) (간단 담소🤣)
 - [Boost-SwiftUI-2024.03.04(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.03.04(화).md)
 - [Boost-SwiftUI-2024.02.25(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.02.25(화).md)
 - [Boost-SwiftUI-2024.02.11(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.02.11(화).md)
@@ -125,6 +126,8 @@
 
 # ✅ 함께 본 WWDC
 ## 2025년
+- 3월 25일
+  - [WWDC22 - Eliminate data races using Swift Concurrency](https://developer.apple.com/kr/videos/play/wwdc2022/110351/)
 - 3월 11일
   - [WWDC24 - Go beyond the window with SwiftUI](https://developer.apple.com/videos/play/wwdc2023/10111/)
 - 3월 4일
