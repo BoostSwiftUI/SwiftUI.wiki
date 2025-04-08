@@ -1,5 +1,6 @@
 # 👊🏻 SwiftUI 뿌수기
 # ✍🏻 스터디 요약
+- Boost-SwiftUI-2024.04.08(화) (PointFree 함께 보기)
 - Boost-SwiftUI-2024.04.01(화) (PointFree 함께 보기)
 - Boost-SwiftUI-2024.03.25(화) (간단 담소🤣)
 - [Boost-SwiftUI-2024.03.04(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.03.04(화).md)
@@ -110,7 +111,6 @@
 
 - [WWDC21 - Swift Concurrency: Behind the scenes](https://developer.apple.com/wwdc21/10254)
 - [WWDC21 - Meet async/await in Swift](https://developer.apple.com/videos/play/wwdc2021/10132/)
-- [WWDC21 - Protect mutable state with Swift actors](https://developer.apple.com/videos/play/wwdc2021/10133/)
 
 **AI (CoreML)**
 
@@ -128,6 +128,8 @@
 
 # ✅ 함께 본 WWDC
 ## 2025년
+- 4월 8일
+  - [WWDC21 - Protect mutable state with Swift actors](https://developer.apple.com/videos/play/wwdc2021/10133/)
 - 3월 25일
   - [WWDC22 - Eliminate data races using Swift Concurrency](https://developer.apple.com/kr/videos/play/wwdc2022/110351/)
 - 3월 11일
