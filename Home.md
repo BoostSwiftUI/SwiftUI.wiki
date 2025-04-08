@@ -1,5 +1,6 @@
 # 👊🏻 SwiftUI 뿌수기
 # ✍🏻 스터디 요약
+- Boost-SwiftUI-2024.04.01(화) (PointFree 함께 보기)
 - Boost-SwiftUI-2024.03.25(화) (간단 담소🤣)
 - [Boost-SwiftUI-2024.03.04(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.03.04(화).md)
 - [Boost-SwiftUI-2024.02.25(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.02.25(화).md)
