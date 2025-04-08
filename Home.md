@@ -109,7 +109,7 @@
 
 - [WWDC21 - Swift Concurrency: Behind the scenes](https://developer.apple.com/wwdc21/10254)
 - [WWDC21 - Meet async/await in Swift](https://developer.apple.com/videos/play/wwdc2021/10132/)
-- [WWDC32 - Protect mutable state with Swift actors](https://developer.apple.com/videos/play/wwdc2021/10133/)
+- [WWDC21 - Protect mutable state with Swift actors](https://developer.apple.com/videos/play/wwdc2021/10133/)
 
 **AI (CoreML)**
 
