@@ -128,7 +128,7 @@
 
 # ✅ 함께 본 WWDC
 ## 2025년
-- 4월 8일
+- 4월 15일
   - [WWDC21 - Protect mutable state with Swift actors](https://developer.apple.com/videos/play/wwdc2021/10133/)
 - 3월 25일
   - [WWDC22 - Eliminate data races using Swift Concurrency](https://developer.apple.com/kr/videos/play/wwdc2022/110351/)
