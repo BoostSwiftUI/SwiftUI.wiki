@@ -1,5 +1,6 @@
 # 👊🏻 SwiftUI 뿌수기
 # ✍🏻 스터디 요약
+- [Boost-SwiftUI-2024.04.22(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.04.22(화).md)
 - [Boost-SwiftUI-2024.04.15(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.04.15(화).md)
 - Boost-SwiftUI-2024.04.08(화) (PointFree 함께 보기)
 - Boost-SwiftUI-2024.04.01(화) (PointFree 함께 보기)
@@ -129,7 +130,9 @@
 
 # ✅ 함께 본 WWDC
 ## 2025년
-- 4월 23일
+- 4월 29일
+  - [WWDC22 - What's new in Swift-DocC](https://developer.apple.com/videos/play/wwdc2022/110368/)
+- 4월 22일
   - [WWDC22 - Design for Arabic](https://developer.apple.com/videos/play/wwdc2022/10034/)
 - 4월 15일
   - [WWDC21 - Protect mutable state with Swift actors](https://developer.apple.com/videos/play/wwdc2021/10133/)
