@@ -1,5 +1,6 @@
 # 👊🏻 SwiftUI 뿌수기
 # ✍🏻 스터디 요약
+- [Boost-SwiftUI-2024.05.13(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.05.13(화).md)
 - [Boost-SwiftUI-2024.04.22(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.04.22(화).md)
 - [Boost-SwiftUI-2024.04.15(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.04.15(화).md)
 - Boost-SwiftUI-2024.04.08(화) (PointFree 함께 보기)
@@ -130,6 +131,10 @@
 
 # ✅ 함께 본 WWDC
 ## 2025년
+- 5월 20일
+  - [WWDC22 - Design protocol interfaces in Swift](https://developer.apple.com/kr/videos/play/wwdc2022/110353/)
+- 5월 13일
+  - [WWDC22 - Design protocol interfaces in Swift](https://developer.apple.com/kr/videos/play/wwdc2022/110353/)
 - 4월 29일
   - [WWDC22 - What's new in Swift-DocC](https://developer.apple.com/videos/play/wwdc2022/110368/)
 - 4월 22일
