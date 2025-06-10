@@ -88,6 +88,8 @@
 
 # ✅ 함께 본 WWDC
 ## 2025년
+- 6월 17일
+  - [WWDC25 - What’s new in Xcode](https://developer.apple.com/videos/play/wwdc2025/247)
 - 5월 27일
   - [WWDC24 - Meet the next generation of CarPlay architecture](https://developer.apple.com/videos/play/wwdc2024/10111)
 - 5월 20일
