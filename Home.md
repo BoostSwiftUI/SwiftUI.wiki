@@ -14,7 +14,7 @@
 - [Boost-SwiftUI-2025.02.04(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.02.04(화).md)
 - [Boost-SwiftUI-2025.01.21(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.01.21(화).md)
 - [Boost-SwiftUI-2025.01.14(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.01.14(화).md)
-- [Boost-SwiftUI-2025.01.07(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.01.07(화).md)
+- [Boost-SwiftUI-2025.01.07(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902025.01.07(화).md)
 - 겨울 방학☃️ (2024.12.24, 2024.12.31)
 - Boost-SwiftUI-2024.12.17(화) (기록 없음😭)
 - [Boost-SwiftUI-2024.12.10(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.12.10(화).md)
