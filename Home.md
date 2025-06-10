@@ -1,10 +1,10 @@
 # 👊🏻 SwiftUI 뿌수기
 # ✍🏻 스터디 요약
-- [Boost-SwiftUI-2025.06.10(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.06.10(화).md)
-- [Boost-SwiftUI-2025.05.20(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.05.20(화).md)
-- [Boost-SwiftUI-2025.05.13(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.05.13(화).md)
-- [Boost-SwiftUI-2025.04.22(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.04.22(화).md)
-- [Boost-SwiftUI-2025.04.15(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902024.04.15(화).md)
+- [Boost-SwiftUI-2025.06.10(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902025.06.10(화).md)
+- [Boost-SwiftUI-2025.05.20(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902025.05.20(화).md)
+- [Boost-SwiftUI-2025.05.13(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902025.05.13(화).md)
+- [Boost-SwiftUI-2025.04.22(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902025.04.22(화).md)
+- [Boost-SwiftUI-2025.04.15(화)](https://github.com/BoostSwiftUI/SwiftUI/wiki/Boost%E2%80%90SwiftUI%E2%80%902025.04.15(화).md)
 - Boost-SwiftUI-2025.04.08(화) (PointFree 함께 보기)
 - Boost-SwiftUI-2025.04.01(화) (PointFree 함께 보기)
 - Boost-SwiftUI-2025.03.25(화) (간단 담소🤣)
