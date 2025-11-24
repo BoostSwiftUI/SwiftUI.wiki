@@ -225,4 +225,5 @@
 
 ### 홍승현
 - [[승현] Regular property, State, Binding를 어떻게 사용해야할까?](https://github.com/BoostSwiftUI/SwiftUI/wiki/%5B%ED%99%8D%EC%8A%B9%ED%98%84%5D-%E2%80%90-Regular-property,-State,-Binding%EB%A5%BC-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%95%BC%ED%95%A0%EA%B9%8C%3F)
-https://github.com/BoostSwiftUI/SwiftUI/wiki/AI-%EC%B9%9C%ED%99%94%EC%A0%81-%EC%BD%94%EB%93%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4-%E2%80%90-AI%EB%8A%94-%EC%99%9C-%EB%82%B4-%EC%BD%94%EB%93%9C%EC%97%90%EC%84%9C%EB%A7%8C-%ED%97%A4%EB%A7%AC%EA%B9%8C%3F
+- [AI 친화적 코드베이스 ‐ AI는 왜 내 코드에서만 헤맬까?](https://github.com/BoostSwiftUI/SwiftUI/wiki/AI-%EC%B9%9C%ED%99%94%EC%A0%81-%EC%BD%94%EB%93%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4-%E2%80%90-AI%EB%8A%94-%EC%99%9C-%EB%82%B4-%EC%BD%94%EB%93%9C%EC%97%90%EC%84%9C%EB%A7%8C-%ED%97%A4%EB%A7%AC%EA%B9%8C%3F)
+- [Xcode Internals: 내부에 숨겨진 파일들](https://github.com/BoostSwiftUI/SwiftUI/wiki/Xcode-Internals:-%EB%82%B4%EB%B6%80%EC%97%90-%EC%88%A8%EA%B2%A8%EC%A7%84-%ED%8C%8C%EC%9D%BC%EB%93%A4)
